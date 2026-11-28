@@ -1838,7 +1838,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/tostadora-philips-daily-collection.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 55,
@@ -1869,7 +1871,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/papel-para-freidora-de-aire-edihome.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 56,
@@ -1899,7 +1903,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/rasqueta-vitroceramica-miax.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 57,
@@ -1928,7 +1934,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/escobilla-wc-silicona-ibergrif.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 58,
@@ -1959,7 +1967,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/bolsa-de-agua-caliente-revitale-2-l.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 59,
@@ -1990,7 +2000,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/manta-electrica-mia-coco-160-x-130.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 60,
@@ -2020,7 +2032,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/cubos-de-almacenaje-plegables-amazon-basics.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 61,
@@ -2051,7 +2065,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/organizador-de-cajones-dimj-24-celdas.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 62,
@@ -2081,7 +2097,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/amazon-fire-tv-stick-hd.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 63,
@@ -2111,7 +2129,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/termometro-infrarrojo-viproud.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 64,
@@ -2141,7 +2161,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/arrancador-de-bateria-astroai-b8.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 65,
@@ -2171,7 +2193,9 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/cargador-coche-usb-c-iniu-60w.webp",
+    "imagenIlustrativa": true
   },
   {
     "numero": 66,
@@ -2200,6 +2224,8 @@
       "youtube": ""
     },
     "destacado": false,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-28",
+    "imagen": "assets/img/rascador-de-hielo-murska.webp",
+    "imagenIlustrativa": true
   }
 ]
