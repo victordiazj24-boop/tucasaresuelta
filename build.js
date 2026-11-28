@@ -153,7 +153,8 @@ ${body}
   <p>© ${year} ${esc(cfg.nombre)} · tucasaresuelta.com</p>
 </div></footer>
 ${data ? `<script>window.CR_PRODUCTS=${JSON.stringify(prods.map((p) => ({ n: p.numero, s: p.slug, t: p.nombre, c: catOf(p.categoria).nombre, r: p.resumen, i: p.idealPara, pr: p.pros, co: p.contras, pb: (p.problemas || []).map(probName), u: amazonUrl(p) })))};window.CR_BASE=${JSON.stringify(base)};</script>` : ""}
-<script src="${base}assets/app.js?v=${VER}" defer></script>`;
+<script src="${base}assets/app.js?v=${VER}" defer></script>
+${noindex || preview ? "" : `<script data-goatcounter="https://tucasaresuelta.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`}`;
   if (preview) return head + "\n" + content; // la vista previa la envuelve el visor
   return `<!doctype html>
 <html lang="es">
@@ -342,7 +343,7 @@ add("aviso-legal.html", layout({ title: "Aviso legal y privacidad", description:
 <h2>Programa de Afiliados de Amazon</h2><p>${esc(cfg.aviso)} Casa Resuelta participa en el Programa de Afiliados de Amazon EU, un programa de publicidad para afiliados diseñado para ofrecer a sitios web un modo de obtener comisiones por publicidad, publicitando e incluyendo enlaces a Amazon.es.</p>
 <h2>Precios</h2><p>Esta web no muestra precios. El precio y la disponibilidad son los que indique Amazon en el momento de la compra.</p>
 <h2>Datos personales</h2><p>Esta web no tiene formularios de registro ni guarda datos personales. Tus favoritos y tu comparador se guardan solo en tu navegador.</p>
-<h2>Cookies</h2><p>Esta web no instala cookies propias. Al hacer clic en un enlace de Amazon, Amazon puede instalar sus cookies según su propia política de privacidad.</p>
+<h2>Cookies</h2><p>Esta web no instala cookies propias. Para contar las visitas usa GoatCounter, un contador sin cookies que no guarda datos personales ni sigue a nadie entre webs. Al hacer clic en un enlace de Amazon, Amazon puede instalar sus cookies según su propia política de privacidad.</p>
 <h2>Titular</h2><p>Titular: Casa Resuelta (tucasaresuelta.com). Para cualquier consulta, escribe al correo de contacto del titular.</p>
 </div></section>` }));
 
