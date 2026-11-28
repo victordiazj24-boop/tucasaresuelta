@@ -23,6 +23,12 @@
 }
 :root { color-scheme: light; }
 
+/* Fuentes alojadas en la propia web (más rápido que pedirlas a Google) */
+@font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url(fonts/figtree.woff2) format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 200 800; font-stretch: 75% 100%; font-display: swap; src: url(fonts/bricolage.woff2) format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 500 600; font-display: swap; src: url(fonts/plexmono-600.woff2) format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/plexmono-700.woff2) format("woff2"); }
+
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--f-body); }
@@ -180,6 +186,7 @@ dialog::backdrop { background: rgb(20 12 8 / .55); backdrop-filter: blur(3px); }
 @media (max-width: 760px) {
   .hero-grid, .pd { grid-template-columns: minmax(0, 1fr); }
   .pd-visual { position: static; }
+  .pd-visual .card-visual { aspect-ratio: 16 / 10; }
 }
 
 /* Lista de una guía */
@@ -231,3 +238,57 @@ dialog::backdrop { background: rgb(20 12 8 / .55); backdrop-filter: blur(3px); }
 .catalog .chips::-webkit-scrollbar { display: none; }
 .catalog .chips .chip { flex: none; white-space: nowrap; }
 @media (min-width: 900px) { .catalog .chips { margin-inline: 0; padding-inline: 0; } }
+
+
+/* ---------- Mejoras noviembre 2026: rapidez y comodidad ---------- */
+.top { transition: transform .25s ease; }
+@media (max-width: 640px) { .top.tuck { transform: translateY(-100%); } }
+.card-visual img { aspect-ratio: 16 / 9; }
+.new { position: absolute; bottom: 10px; left: 10px; font: 700 .72rem/1 var(--f-body); letter-spacing: .04em; text-transform: uppercase; background: var(--accent); color: var(--accent-ink); padding: 5px 8px; border-radius: 6px; }
+.chip-new { border-color: var(--mark); }
+/* Hueco digno mientras llega la foto */
+.noimg { background: radial-gradient(120% 90% at 30% 20%, #ffe9d6 0%, #ffd6b3 60%, #ffc597 100%); }
+.ph { display: grid; justify-items: center; gap: 6px; color: var(--accent); text-align: center; padding: 12px; }
+.ph svg { width: 64px; height: 64px; }
+.ph span { font: 700 .95rem/1.1 var(--f-display); color: var(--ink); opacity: .75; }
+.pd-visual .ph svg { width: 120px; height: 120px; }
+.pd-visual .ph span { font-size: 1.3rem; }
+/* Compartir */
+.share { display: inline-flex; align-items: center; gap: 6px; margin-left: 6px; font: 700 .85rem var(--f-body); color: var(--accent); background: var(--accent-soft); border: 0; border-radius: 999px; padding: 6px 12px; cursor: pointer; vertical-align: middle; }
+.share svg { width: 15px; height: 15px; }
+/* Barra de compra fija en la ficha */
+.buybar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 24; display: flex; align-items: center; gap: 12px; background: color-mix(in srgb, var(--surface) 96%, transparent); backdrop-filter: blur(10px); border-top: 1px solid var(--line); box-shadow: 0 -8px 24px -14px rgb(36 24 19 / .3); padding: 10px var(--gutter-r) calc(10px + env(safe-area-inset-bottom, 0px)) var(--gutter-l); transform: translateY(110%); transition: transform .25s; }
+.buybar.on { transform: none; }
+.buybar-name { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.buybar-name strong { font: 700 .95rem/1.2 var(--f-display); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.buybar .btn { flex: none; }
+@media (min-width: 900px) { .buybar { left: auto; right: 20px; bottom: 20px; max-width: 460px; border: 1px solid var(--line); border-radius: 16px; padding: 10px 10px 10px 16px; } }
+/* Volver arriba */
+.totop { position: fixed; right: 14px; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 22; width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--accent); font: 700 1.3rem/1 var(--f-body); box-shadow: var(--shadow); cursor: pointer; opacity: 0; pointer-events: none; transform: translateY(10px); transition: opacity .2s, transform .2s; }
+.totop.on { opacity: 1; pointer-events: auto; transform: none; }
+body:has(.tray.on) .totop, body:has(.buybar.on) .totop { bottom: calc(86px + env(safe-area-inset-bottom, 0px)); }
+.foot { padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px)); }
+
+/* Móvil: dos productos por fila, tarjetas compactas (se ven muchos más de un vistazo) */
+@media (max-width: 560px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .card:hover { transform: none; }
+  .card-body { padding: 10px 10px 8px; gap: 6px; }
+  .card h3 { font-size: .98rem; line-height: 1.18; }
+  .card-cat { font-size: .62rem; }
+  .card-sum { font-size: .84rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .card .solves, .card .cmp, .card .btn-ghost { display: none; }
+  .card-actions { grid-template-columns: 1fr; padding: 0 10px 10px; }
+  .card-actions .btn { padding: 11px 8px; font-size: .86rem; gap: 6px; }
+  .card-actions .btn svg { width: 13px; height: 13px; }
+  .card .tag { top: 8px; left: 8px; font-size: .72rem; padding: 5px 7px 5px 11px; }
+  .card .fav { width: 34px; height: 34px; top: 6px; right: 6px; }
+  .card .fav svg { width: 17px; height: 17px; }
+  .card .ilus { font-size: .56rem; bottom: 5px; right: 5px; padding: 2px 4px; }
+  .card .new { bottom: 6px; left: 6px; font-size: .6rem; padding: 3px 6px; }
+  .card .ph svg { width: 44px; height: 44px; }
+  .card .ph span { font-size: .8rem; }
+  .hero-compact h1 { font-size: 1.65rem; }
+  .toolbar { gap: 8px; margin-block: 12px 14px; }
+  .toolbar .select, .toolbar .toggle { flex: 1; padding: 10px 12px; }
+}

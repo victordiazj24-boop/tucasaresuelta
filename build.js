@@ -62,26 +62,38 @@ const SVG = {
   home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="m9 15 2 2 4-4"/></svg>',
   search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
   heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5C19 15.6 12 20 12 20z"/></svg>',
+  share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>',
   out: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>',
 };
 
-function visual(p, base, eager) {
+// Productos añadidos en los últimos 30 días llevan la etiqueta "Nuevo"
+const NEW_MS = 30 * 864e5;
+const isNew = (p) => p.fecha && Date.now() - new Date(p.fecha).getTime() < NEW_MS;
+function visual(p, base, eager, big) {
   const c = catOf(p.categoria);
   // "imagen" acepta una URL, una ruta en assets/img/ o el código HTML completo que da SiteStripe
   const src = p.imagen ? ((p.imagen.match(/src=["']([^"']+)["']/) || [])[1] || p.imagen) : "";
-  const img = src
-    ? `<img src="${esc(/^https?:/.test(src) ? src : base + src)}" alt="${esc(p.nombre)}" ${eager ? "" : 'loading="lazy"'}>${p.imagenIlustrativa ? '<span class="ilus">Imagen ilustrativa</span>' : ""}`
-    : icon(c.icono);
-  return `<div class="card-visual">${img}<span class="tag" title="Número del producto en los vídeos">Nº ${num2(p.numero)}</span></div>`;
+  let img;
+  if (src && /^https?:/.test(src)) img = `<img src="${esc(src)}" alt="${esc(p.nombre)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+  else if (src) {
+    // versión pequeña (480 px) para móvil y tarjetas; la grande (800 px) solo cuando hace falta
+    const sm = src.replace(/assets\/img\//, "assets/img/sm/");
+    const hasSm = fs.existsSync(path.join(ROOT, "src", sm.replace(/^assets\//, "")));
+    const sizes = big ? "(max-width: 760px) 100vw, 560px" : "(max-width: 560px) 50vw, (max-width: 900px) 33vw, 290px";
+    img = `<img src="${esc(base + (hasSm && !big ? sm : src))}"${hasSm ? ` srcset="${esc(base + sm)} 480w, ${esc(base + src)} 800w" sizes="${sizes}"` : ""} width="800" height="450" alt="${esc(p.nombre)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+  }
+  if (img && p.imagenIlustrativa) img += '<span class="ilus">Imagen ilustrativa</span>';
+  if (!img) img = `<div class="ph">${icon(c.icono)}<span>${esc(p.marca || c.nombre)}</span></div>`;
+  return `<div class="card-visual${src ? "" : " noimg"}">${img}<span class="tag" title="Número del producto en los vídeos">Nº ${num2(p.numero)}</span>${isNew(p) ? '<span class="new">Nuevo</span>' : ""}</div>`;
 }
 const buyBtn = (p, cls = "", label = "Ver precio en Amazon") =>
   `<a class="btn btn-amazon ${cls}" href="${esc(amazonUrl(p))}" target="_blank" rel="sponsored nofollow noopener" data-buy="${p.numero}">${label} ${SVG.out}</a>`;
 
-function card(p, base) {
+function card(p, base, eager) {
   const c = catOf(p.categoria);
   const url = `${base}producto/${p.slug}.html`;
-  return `<article class="card" data-num="${p.numero}" data-cat="${p.categoria}" data-prob="${(p.problemas || []).join(" ")}" data-name="${esc((p.nombre + " " + p.marca + " " + p.resumen).toLowerCase())}" data-date="${p.fecha || ""}" data-dest="${p.destacado ? 1 : 0}">
-  ${visual(p, base)}
+  return `<article class="card" data-num="${p.numero}" data-cat="${p.categoria}" data-prob="${(p.problemas || []).join(" ")}" data-name="${esc((p.nombre + " " + p.marca + " " + p.resumen).toLowerCase())}" data-date="${p.fecha || ""}" data-dest="${p.destacado ? 1 : 0}" data-new="${isNew(p) ? 1 : 0}">
+  ${visual(p, base, eager)}
   <button class="fav" type="button" aria-pressed="false" aria-label="Guardar ${esc(p.nombre)} en favoritos" data-fav="${p.numero}">${SVG.heart}</button>
   <div class="card-body">
     <span class="card-cat">${esc(c.nombre)}</span>
@@ -94,7 +106,7 @@ function card(p, base) {
 </article>`;
 }
 
-function layout({ title, description, base, canonical, body, current = "", jsonld, noindex, preview, image, type = "website", fullTitle: ft }) {
+function layout({ data, title, description, base, canonical, body, current = "", jsonld, noindex, preview, image, type = "website", fullTitle: ft }) {
   const fullTitle = ft || (title === cfg.nombre ? `${cfg.nombre} · ${cfg.eslogan}` : `${title} · ${cfg.nombre}`);
   const ogImage = image ? (/^https?:/.test(image) ? image : `${cfg.dominio}/${image}`) : `${cfg.dominio}/assets/img/compartir.jpg`;
   const navItem = (href, label, key, cls = "") => `<a class="${cls}" href="${base}${href}"${current === key ? ' aria-current="page"' : ""}>${label}</a>`;
@@ -113,8 +125,8 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ea580c">
 <link rel="icon" href="${base}favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap">
+<link rel="preload" href="${base}assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${base}assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${base}assets/style.css?v=${VER}">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}`;
   const content = `<a class="skip" href="#main">Saltar al contenido</a>
@@ -140,7 +152,7 @@ ${body}
   </nav>
   <p>© ${year} ${esc(cfg.nombre)} · tucasaresuelta.com</p>
 </div></footer>
-<script>window.CR_PRODUCTS=${JSON.stringify(prods.map((p) => ({ n: p.numero, s: p.slug, t: p.nombre, c: catOf(p.categoria).nombre, r: p.resumen, i: p.idealPara, pr: p.pros, co: p.contras, pb: (p.problemas || []).map(probName), u: amazonUrl(p) })))};window.CR_BASE=${JSON.stringify(base)};</script>
+${data ? `<script>window.CR_PRODUCTS=${JSON.stringify(prods.map((p) => ({ n: p.numero, s: p.slug, t: p.nombre, c: catOf(p.categoria).nombre, r: p.resumen, i: p.idealPara, pr: p.pros, co: p.contras, pb: (p.problemas || []).map(probName), u: amazonUrl(p) })))};window.CR_BASE=${JSON.stringify(base)};</script>` : ""}
 <script src="${base}assets/app.js?v=${VER}" defer></script>`;
   if (preview) return head + "\n" + content; // la vista previa la envuelve el visor
   return `<!doctype html>
@@ -183,11 +195,12 @@ function homeBody(base) {
   </div></div>
   <div class="chips catchips" id="catchips" role="group" aria-label="Filtrar por categoría">
     <button class="chip" type="button" aria-pressed="true" data-cat="">Todo</button>
+    ${prods.some(isNew) ? `<button class="chip chip-new" type="button" aria-pressed="false" data-cat="__new">Novedades<span class="count">${prods.filter(isNew).length}</span></button>` : ""}
     ${cats.map((c) => `<button class="chip" type="button" aria-pressed="false" data-cat="${c.slug}">${esc(c.nombre)}</button>`).join("\n    ")}
   </div>
   <p class="result-line" id="resultline" aria-live="polite">${prods.length} productos</p>
   <div class="grid" id="grid">
-${prods.map((p) => card(p, base)).join("\n")}
+${prods.map((p, i) => card(p, base, i < 2)).join("\n")}
   </div>
   <p class="empty" id="empty" hidden>No hay productos con esos filtros. <button class="link" type="button" data-reset>Quitar filtros</button></p>
 </div></section>
@@ -234,8 +247,8 @@ const itemList = (list, name) => ({
   itemListElement: list.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${cfg.dominio}/producto/${p.slug}.html`, name: p.nombre })),
 });
 
-add("index.html", layout({ title: cfg.nombre, fullTitle: `${cfg.nombre} · Los mejores productos de Amazon para casa, explicados`, description: cfg.descripcion, base: "", canonical: "", current: "home", body: homeBody(""), jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", name: cfg.nombre, url: cfg.dominio }, itemList(prods, "Productos para el hogar")] }));
-add("preview.html", layout({ title: cfg.nombre, description: cfg.descripcion, base: "", canonical: "", current: "home", body: homeBody(""), preview: true, noindex: true }));
+add("index.html", layout({ title: cfg.nombre, fullTitle: `${cfg.nombre} · Los mejores productos de Amazon para casa, explicados`, description: cfg.descripcion, base: "", canonical: "", current: "home", data: true, body: homeBody(""), jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", name: cfg.nombre, url: cfg.dominio }, itemList(prods, "Productos para el hogar")] }));
+add("preview.html", layout({ title: cfg.nombre, description: cfg.descripcion, base: "", canonical: "", current: "home", data: true, body: homeBody(""), preview: true, noindex: true }));
 
 // Texto extra (secciones y preguntas frecuentes) para guías y categorías
 function extra(o) {
@@ -252,19 +265,19 @@ const faqLd = (o) => (o.faq && o.faq.length ? [{ "@context": "https://schema.org
 for (const p of prods) {
   const base = "../";
   const c = catOf(p.categoria);
-  const related = prods.filter((x) => x !== p && (x.categoria === p.categoria || x.problemas.some((y) => p.problemas.includes(y)))).slice(0, 3);
+  const related = [...prods.filter((x) => x !== p && x.categoria === p.categoria), ...prods.filter((x) => x !== p && x.categoria !== p.categoria && x.problemas.some((y) => p.problemas.includes(y)))].slice(0, 4);
   const inGuides = guias.filter((g) => g.productos.includes(p.numero));
   const body = `<div class="wrap">
   <p class="crumbs"><a href="${base}index.html">Inicio</a> / <a href="${base}categoria/${c.slug}.html">${esc(c.nombre)}</a> / ${esc(p.nombre)}</p>
   <div class="pd">
-    <div class="pd-visual">${visual(p, base, true)}</div>
+    <div class="pd-visual">${visual(p, base, true, true)}</div>
     <div class="pd-info">
       <p class="eyebrow">${esc(c.nombre)} · ${esc(p.marca || "")}</p>
       <h1>${esc(p.nombre)}</h1>
       <p class="pd-lead">${esc(p.resumen)}</p>
       <div class="solves">${p.problemas.map((x) => `<span>Resuelve: ${esc(probName(x))}</span>`).join("")}</div>
-      <div class="pd-cta">${buyBtn(p, "btn-big")}<button class="fav" style="position:static" type="button" aria-pressed="false" aria-label="Guardar en favoritos" data-fav="${p.numero}">${SVG.heart}</button></div>
-      <p class="pd-note">Te lleva a Amazon. Allí ves el precio de hoy, las opiniones y el envío.</p>
+      <div class="pd-cta" id="maincta">${buyBtn(p, "btn-big")}<button class="fav" style="position:static" type="button" aria-pressed="false" aria-label="Guardar en favoritos" data-fav="${p.numero}">${SVG.heart}</button></div>
+      <p class="pd-note">Te lleva a Amazon. Allí ves el precio de hoy, las opiniones y el envío. <button class="share" type="button" data-share="${esc(p.nombre)}">${SVG.share} Compartir</button></p>
       <div class="prose"><h2>Por qué lo recomendamos</h2><p>${esc(p.porQue)}</p></div>
       <div class="proscons">
         <div class="pc-pro"><h3>Lo mejor</h3><ul>${(p.pros || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
@@ -276,6 +289,7 @@ for (const p of prods) {
     </div>
   </div>
 </div>
+<div class="buybar" id="buybar" aria-hidden="true"><div class="buybar-name"><span class="eyebrow">Nº ${num2(p.numero)}</span><strong>${esc(p.nombre)}</strong></div>${buyBtn(p, "", "Ver precio")}</div>
 ${related.length ? `<section class="band"><div class="wrap"><div class="band-head"><h2>También te puede interesar</h2></div><div class="grid">${related.map((x) => card(x, base)).join("")}</div></div></section>` : ""}`;
   const jsonld = { "@context": "https://schema.org", "@type": "Product", name: p.nombre, description: p.resumen, brand: { "@type": "Brand", name: p.marca }, category: c.nombre };
   if (p.imagen) jsonld.image = /^https?:/.test(p.imagen) ? p.imagen : `${cfg.dominio}/${p.imagen}`;
@@ -315,7 +329,7 @@ ${extra(g)}`;
 add("guias.html", layout({ title: "Guías de compra para el hogar", description: "Listas y guías para elegir rápido productos de Amazon para casa.", base: "", canonical: "guias.html", current: "guias", body: `<section class="hero"><div class="wrap"><p class="eyebrow">${guias.length} guías</p><h1>Guías para elegir sin perder la tarde</h1><p class="hero-lead">Cada guía agrupa los productos que resuelven un mismo problema, ordenados por lo que más se nota en el día a día.</p></div></section><section class="catalog"><div class="wrap"><div class="guides">${guias.map((g) => guideCard(g, "")).join("")}</div></div></section>` }));
 
 // Página para el enlace de la bio de TikTok/YouTube
-add("videos.html", layout({ title: "Productos vistos en TikTok y YouTube Shorts", description: "Busca por número el producto que has visto en nuestros vídeos de TikTok y YouTube Shorts y ve directo a Amazon.", base: "", canonical: "videos.html", current: "videos", body: `<section class="hero"><div class="wrap hero-grid">
+add("videos.html", layout({ title: "Productos vistos en TikTok y YouTube Shorts", description: "Busca por número el producto que has visto en nuestros vídeos de TikTok y YouTube Shorts y ve directo a Amazon.", base: "", canonical: "videos.html", current: "videos", data: true, body: `<section class="hero"><div class="wrap hero-grid">
   <div><p class="eyebrow">Enlace de la bio</p><h1>¿Qué número salía en el vídeo?</h1><p class="hero-lead">Cada producto de nuestros TikToks y Shorts tiene un número. Escríbelo o búscalo en la lista; el más nuevo está arriba.</p></div>
   <form class="numcard" id="numform"><label for="numinput">Número del vídeo</label><div class="numrow"><input id="numinput" name="n" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="Nº 07" autocomplete="off"><button type="submit">Buscar</button></div><p class="numresult" id="numresult" aria-live="polite"></p></form>
 </div></section>
@@ -364,6 +378,7 @@ for (const [file, html] of redirects) if (!fs.existsSync(path.join(OUT, file))) 
 fs.mkdirSync(path.join(OUT, "assets"), { recursive: true });
 fs.copyFileSync(path.join(ROOT, "src/style.css"), path.join(OUT, "assets/style.css"));
 fs.copyFileSync(path.join(ROOT, "src/app.js"), path.join(OUT, "assets/app.js"));
+fs.cpSync(path.join(ROOT, "src/fonts"), path.join(OUT, "assets/fonts"), { recursive: true });
 if (fs.existsSync(path.join(ROOT, "src/img"))) fs.cpSync(path.join(ROOT, "src/img"), path.join(OUT, "assets/img"), { recursive: true });
 fs.writeFileSync(path.join(OUT, "favicon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#ea580c"/><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15 16 7l10 8"/><path d="M9 14v11h14V14"/><path d="m12.5 19.5 2.5 2.5 4.5-4.5"/></g></svg>`);
 fs.writeFileSync(path.join(OUT, "CNAME"), new URL(cfg.dominio).hostname + "\n");

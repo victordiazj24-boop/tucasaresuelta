@@ -36,27 +36,28 @@
   },
   {
     "numero": 2,
-    "slug": "robot-aspirador-y-friegasuelos-roborock-q10-s5",
-    "nombre": "Robot aspirador y friegasuelos roborock Q10 S5",
-    "marca": "roborock",
+    "slug": "robot-aspirador-y-friegasuelos-lefant-m1",
+    "nombre": "Robot aspirador y friegasuelos Lefant M1",
+    "marca": "Lefant",
     "categoria": "limpieza",
     "problemas": [
       "polvo",
       "ahorro"
     ],
-    "resumen": "Aspira y friega mientras tú haces otra cosa, programado desde el móvil.",
+    "resumen": "Aspira y friega con navegación láser mientras tú haces otra cosa, programado desde el móvil.",
     "porQue": "Mapea la casa, vuelve solo a su base y lo puedes lanzar desde el trabajo para encontrarte el suelo limpio. Con mascotas, pasarlo a diario cambia la casa por completo.",
     "pros": [
       "Limpieza diaria sin esfuerzo",
-      "Mapas y zonas prohibidas desde la app",
-      "Aspira y friega a la vez"
+      "Navegación láser y mapas en la app",
+      "Aspira y friega a la vez",
+      "Mucho más barato que los de marcas premium"
     ],
     "contras": [
       "Hay que recoger cables y calcetines del suelo antes",
-      "Los modelos con base de autovaciado son más caros"
+      "No tiene base de autovaciado: vacías el depósito tú"
     ],
     "idealPara": "Casas con mascotas o con poco tiempo para pasar la aspiradora.",
-    "enlace": "https://link.amazon/B0bDC18IY",
+    "enlace": "https://www.amazon.es/dp/B0FQPD78WL",
     "imagen": "assets/img/robot-aspirador-roborock.webp",
     "videos": {
       "tiktok": "",
@@ -66,7 +67,8 @@
     "fecha": "2026-09-25",
     "imagenIlustrativa": true,
     "slugsAnteriores": [
-      "robot-aspirador-roborock"
+      "robot-aspirador-roborock",
+      "robot-aspirador-y-friegasuelos-roborock-q10-s5"
     ]
   },
   {
@@ -102,8 +104,8 @@
   },
   {
     "numero": 4,
-    "slug": "sartenes-tefal-ingenio-unlimited-on",
-    "nombre": "Sartenes Tefal Ingenio Unlimited On (22 y 26 cm)",
+    "slug": "sartenes-tefal-ingenio-emotion",
+    "nombre": "Sartenes Tefal Ingenio Emotion (22, 24 y 28 cm)",
     "marca": "Tefal",
     "categoria": "cocina",
     "problemas": [
@@ -113,15 +115,15 @@
     "porQue": "Con el mango quitado, todo el juego cabe en un solo cajón. Además pasan del fuego al horno y a la nevera en el mismo recipiente, así que lavas menos cacharros.",
     "pros": [
       "Ahorran muchísimo espacio",
-      "Valen para fuego, horno y nevera",
-      "Un solo mango para todo el juego"
+      "Valen para inducción, fuego y horno",
+      "Un solo mango para las tres"
     ],
     "contras": [
       "Si pierdes el mango, no puedes usarlas",
       "Comprueba que el juego que eliges sirve para inducción"
     ],
     "idealPara": "Cocinas pequeñas y pisos de alquiler.",
-    "enlace": "https://link.amazon/B06jaCO3O",
+    "enlace": "https://www.amazon.es/dp/B0D36DNPXN",
     "imagen": "assets/img/sartenes-tefal-ingenio-unlimited-on.webp",
     "videos": {
       "tiktok": "",
@@ -130,7 +132,8 @@
     "destacado": false,
     "fecha": "2026-09-25",
     "slugsAnteriores": [
-      "sartenes-tefal-ingenio"
+      "sartenes-tefal-ingenio",
+      "sartenes-tefal-ingenio-unlimited-on"
     ],
     "imagenIlustrativa": true
   },
@@ -270,9 +273,9 @@
   },
   {
     "numero": 9,
-    "slug": "bascula-de-cocina-digital",
-    "nombre": "Báscula de cocina digital",
-    "marca": "Varias marcas",
+    "slug": "bascula-de-cocina-digital-amazon-basics",
+    "nombre": "Báscula de cocina digital Amazon Basics",
+    "marca": "Amazon Basics",
     "categoria": "cocina",
     "problemas": [
       "cocinar-rapido"
@@ -282,7 +285,7 @@
     "pros": [
       "Precisión al gramo",
       "Función tara",
-      "Muy barata"
+      "Muy barata y con más de 100.000 opiniones"
     ],
     "contras": [
       "Funciona con pilas",
@@ -297,7 +300,10 @@
     },
     "destacado": false,
     "fecha": "2026-09-25",
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "slugsAnteriores": [
+      "bascula-de-cocina-digital"
+    ]
   },
   {
     "numero": 10,
@@ -307,7 +313,8 @@
     "categoria": "aire",
     "problemas": [
       "humedad",
-      "alergias"
+      "alergias",
+      "frio"
     ],
     "resumen": "Reduce la humedad del ambiente para evitar moho, malos olores y ropa que no seca.",
     "porQue": "En pisos bajos o zonas de costa, la humedad acaba en manchas negras en las esquinas. Un deshumidificador recoge litros de agua del aire y además ayuda a secar la ropa tendida dentro de casa.",
@@ -1019,9 +1026,9 @@
   },
   {
     "numero": 31,
-    "slug": "tendedero-plegable-leifheit-pegasus-120-solid",
-    "nombre": "Tendedero plegable Leifheit Pegasus 120 Solid",
-    "marca": "Leifheit",
+    "slug": "tendedero-plegable-songmics-con-alas",
+    "nombre": "Tendedero plegable con alas SONGMICS",
+    "marca": "SONGMICS",
     "categoria": "orden",
     "problemas": [
       "humedad",
@@ -1032,14 +1039,14 @@
     "pros": [
       "Mucha cuerda en poco espacio",
       "Se pliega plano",
-      "Ligero"
+      "Estructura de metal estable"
     ],
     "contras": [
       "Los muy baratos se doblan con peso",
       "Elige uno con alas laterales"
     ],
     "idealPara": "Pisos sin terraza ni tendedero exterior.",
-    "enlace": "https://www.amazon.es/dp/B07J57JW92",
+    "enlace": "https://www.amazon.es/dp/B0C8SWGDMN",
     "imagen": "assets/img/tendedero-plegable-leifheit-pegasus-120-solid.webp",
     "videos": {
       "tiktok": "",
@@ -1048,7 +1055,8 @@
     "destacado": false,
     "fecha": "2026-10-21",
     "slugsAnteriores": [
-      "tendedero-plegable"
+      "tendedero-plegable",
+      "tendedero-plegable-leifheit-pegasus-120-solid"
     ],
     "imagenIlustrativa": true
   },
@@ -1093,7 +1101,8 @@
     "marca": "com-four",
     "categoria": "aire",
     "problemas": [
-      "ahorro"
+      "ahorro",
+      "frio"
     ],
     "resumen": "Tira que tapa la rendija de debajo de la puerta y corta el frío y las corrientes.",
     "porQue": "Por la rendija se escapa mucho calor y entra ruido y polvo. Se coloca en un minuto y en invierno se nota en la calefacción.",
@@ -1334,7 +1343,8 @@
     "marca": "Cecotec",
     "categoria": "aire",
     "problemas": [
-      "ahorro"
+      "ahorro",
+      "frio"
     ],
     "resumen": "Calefactor pequeño que calienta una habitación en minutos con termostato.",
     "porQue": "Para calentar solo la habitación en la que estás, sin encender toda la calefacción. Con termostato se para solo al llegar a la temperatura.",
@@ -1431,9 +1441,9 @@
   },
   {
     "numero": 43,
-    "slug": "luz-v16-conectada-sumex-con-geolocalizacion",
-    "nombre": "Luz V16 conectada SUMEX con geolocalización",
-    "marca": "SUMEX",
+    "slug": "luz-v16-conectada-help-flash-iot",
+    "nombre": "Luz V16 conectada help flash IoT+",
+    "marca": "help flash",
     "categoria": "coche",
     "problemas": [
       "coche",
@@ -1444,15 +1454,15 @@
     "pros": [
       "No tienes que caminar por la carretera",
       "Base magnética para el techo del coche",
-      "SIM incluida y activada: avisa a la DGT",
-      "Resistente al agua (IP54)"
+      "Conexión con la DGT incluida",
+      "Una de las V16 más vendidas y baratas"
     ],
     "contras": [
       "Revisa la batería una vez al año",
       "El plan de datos tiene una duración limitada: mira las condiciones"
     ],
     "idealPara": "Cualquier coche o moto que circule por España.",
-    "enlace": "https://www.amazon.es/dp/B0DBM4671C",
+    "enlace": "https://www.amazon.es/dp/B0FHBDDBNT",
     "imagen": "assets/img/luz-v16-conectada-sumex-con-geolocalizacion.webp",
     "videos": {
       "tiktok": "",
@@ -1461,7 +1471,8 @@
     "destacado": false,
     "fecha": "2026-10-22",
     "slugsAnteriores": [
-      "baliza-v16-conectada"
+      "baliza-v16-conectada",
+      "luz-v16-conectada-sumex-con-geolocalizacion"
     ],
     "imagenIlustrativa": true
   },
@@ -1604,27 +1615,26 @@
   },
   {
     "numero": 48,
-    "slug": "soporte-movil-coche-jeezao-anillo-magnetico",
-    "nombre": "Soporte de móvil para coche JEEZAO con anillo magnético (pack de 2)",
-    "marca": "JEEZAO",
+    "slug": "soporte-movil-coche-magnetico-yosh",
+    "nombre": "Soporte de móvil magnético para coche YOSH",
+    "marca": "YOSH",
     "categoria": "coche",
     "problemas": [
       "coche"
     ],
-    "resumen": "Anillo con imán que se pega al móvil y pinza para la rejilla del aire: el GPS siempre a la vista.",
+    "resumen": "Imán que se engancha a la rejilla del aire: acercas el móvil y se queda fijo, con el GPS siempre a la vista.",
     "porQue": "Llevar el móvil suelto o en la mano mientras usas el GPS es peligroso y te pueden multar. Con este soporte lo dejas fijo en la rejilla y a la altura de los ojos.",
     "pros": [
-      "Pack de 2: uno para cada coche o para casa",
-      "El anillo gira 360° y sirve de soporte en la mesa",
-      "Muy barato",
-      "Se pone y se quita en un segundo"
+      "Se pone y se quita el móvil con una mano",
+      "Gira 360°",
+      "Muy barato y con decenas de miles de opiniones"
     ],
     "contras": [
-      "El anillo va pegado a la funda o al móvil",
+      "Hay que pegar una chapa metálica en la funda o el móvil",
       "No apto para rejillas redondas muy finas"
     ],
-    "idealPara": "Quien usa el GPS del móvil a diario o comparte coche.",
-    "enlace": "https://link.amazon/B0477mfdO",
+    "idealPara": "Quien usa el GPS del móvil a diario.",
+    "enlace": "https://www.amazon.es/dp/B01JG7ZMIW",
     "videos": {
       "tiktok": "",
       "youtube": ""
@@ -1632,7 +1642,10 @@
     "destacado": false,
     "fecha": "2026-10-22",
     "imagen": "assets/img/soporte-movil-coche-jeezao-anillo-magnetico.webp",
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "slugsAnteriores": [
+      "soporte-movil-coche-jeezao-anillo-magnetico"
+    ]
   },
   {
     "numero": 49,
@@ -1796,5 +1809,397 @@
     "fecha": "2026-10-22",
     "imagen": "assets/img/pulsioximetro-de-dedo-shyonda.webp",
     "imagenIlustrativa": true
+  },
+  {
+    "numero": 54,
+    "slug": "tostadora-philips-daily-collection",
+    "nombre": "Tostadora Philips Daily Collection",
+    "marca": "Philips",
+    "categoria": "cocina",
+    "problemas": [
+      "cocinar-rapido"
+    ],
+    "resumen": "Tostadora de 2 ranuras con 8 niveles, calienta bollos y descongela el pan.",
+    "porQue": "Es de las tostadoras más vendidas de Amazon por algo: tuesta parejo, tiene soporte para calentar bollos y descongela el pan del congelador en un momento. Desayuno resuelto por muy poco dinero.",
+    "pros": [
+      "8 niveles de tostado",
+      "Rejilla para calentar bollos",
+      "Función descongelar",
+      "Precio muy bajo"
+    ],
+    "contras": [
+      "Solo 2 ranuras",
+      "Las rebanadas muy grandes no caben enteras"
+    ],
+    "idealPara": "Desayunos rápidos y pan congelado.",
+    "enlace": "https://www.amazon.es/dp/B01N9XBDTI",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 55,
+    "slug": "papel-para-freidora-de-aire-edihome",
+    "nombre": "Papel para freidora de aire edihome (100 uds)",
+    "marca": "edihome",
+    "categoria": "cocina",
+    "problemas": [
+      "cocinar-rapido",
+      "grasa-cal"
+    ],
+    "resumen": "Bandejas de papel que se ponen en la cesta de la freidora: nada se pega y no hay que fregarla.",
+    "porQue": "Lo peor de la freidora de aire es limpiar la cesta. Con estos papeles la grasa y el queso se quedan en el papel, lo tiras y la cesta sigue limpia. Valen para freidoras de 5 a 8 litros como la Nº 01.",
+    "pros": [
+      "La cesta no se ensucia",
+      "100 unidades",
+      "Sin BPA",
+      "También valen para el horno"
+    ],
+    "contras": [
+      "Mira el tamaño de tu cesta antes de comprar",
+      "Son de un solo uso"
+    ],
+    "idealPara": "Quien usa la freidora de aire casi a diario.",
+    "enlace": "https://www.amazon.es/dp/B0D3VCV459",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 56,
+    "slug": "rasqueta-vitroceramica-miax",
+    "nombre": "Rasqueta para vitrocerámica miaX Soft-Touch",
+    "marca": "miaX",
+    "categoria": "limpieza",
+    "problemas": [
+      "grasa-cal"
+    ],
+    "resumen": "Rasqueta con cuchilla que quita lo quemado de la vitro y la inducción sin rayarla.",
+    "porQue": "La leche o el aceite quemado no se van con la bayeta. Con la rasqueta, pasada en plano, la placa queda como nueva en un minuto y sin productos fuertes.",
+    "pros": [
+      "Quita lo quemado en segundos",
+      "Cuchillas de repuesto incluidas",
+      "Mango cómodo",
+      "Muy barata"
+    ],
+    "contras": [
+      "Hay que usarla en plano para no rayar",
+      "Ojo con los dedos: la cuchilla corta"
+    ],
+    "idealPara": "Vitrocerámicas e inducción con restos pegados.",
+    "enlace": "https://www.amazon.es/dp/B076N2ZQJZ",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 57,
+    "slug": "escobilla-wc-silicona-ibergrif",
+    "nombre": "Escobilla de baño de silicona Ibergrif",
+    "marca": "Ibergrif",
+    "categoria": "limpieza",
+    "problemas": [
+      "grasa-cal"
+    ],
+    "resumen": "Escobilla de silicona que no retiene suciedad y se seca rápido en su soporte.",
+    "porQue": "Las escobillas de pelo de toda la vida acumulan restos y huelen. Las de silicona se aclaran con la cisterna, se secan antes y llegan bajo el borde del inodoro.",
+    "pros": [
+      "Más higiénica que las de cerdas",
+      "Se seca rápido",
+      "Llega bajo el borde",
+      "Muy barata"
+    ],
+    "contras": [
+      "Frota algo menos fuerte que una de cerdas duras"
+    ],
+    "idealPara": "Cualquier baño, sobre todo si quieres menos olores.",
+    "enlace": "https://www.amazon.es/dp/B08Y51NJ5F",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 58,
+    "slug": "bolsa-de-agua-caliente-revitale-2-l",
+    "nombre": "Bolsa de agua caliente Revitale 2 L con funda",
+    "marca": "Revitale",
+    "categoria": "aire",
+    "problemas": [
+      "frio",
+      "salud"
+    ],
+    "resumen": "La clásica bolsa de agua caliente, con funda suave: calor en la cama sin gastar luz.",
+    "porQue": "Para los pies fríos en la cama o los dolores de tripa y espalda no hay nada más barato: la llenas con agua caliente del grifo o del hervidor y da calor durante horas sin enchufe.",
+    "pros": [
+      "Calor durante horas sin gastar luz",
+      "Funda suave lavable",
+      "2 litros",
+      "Muy barata"
+    ],
+    "contras": [
+      "No uses agua hirviendo: caliente del hervidor sin llegar a hervir",
+      "Revisa el tapón antes de cada uso"
+    ],
+    "idealPara": "Camas frías, dolores musculares y casas sin calefacción.",
+    "enlace": "https://www.amazon.es/dp/B07DM4Y3WK",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 59,
+    "slug": "manta-electrica-mia-coco-160-x-130",
+    "nombre": "Manta eléctrica Mia&Coco 160 x 130 cm",
+    "marca": "Mia&Coco",
+    "categoria": "aire",
+    "problemas": [
+      "frio",
+      "ahorro"
+    ],
+    "resumen": "Manta eléctrica grande con 10 niveles y apagado automático, lavable en lavadora.",
+    "porQue": "Calentar solo el sofá o la cama gasta mucho menos que calentar toda la casa. Esta manta tiene temporizador de 1 a 9 horas, así que puedes dormirte tranquilo.",
+    "pros": [
+      "Calienta en pocos minutos",
+      "10 niveles de calor",
+      "Apagado automático",
+      "Lavable en lavadora"
+    ],
+    "contras": [
+      "Hay que quitar el mando antes de lavarla",
+      "No la dobles mientras está encendida"
+    ],
+    "idealPara": "Sofá y cama en invierno, personas frioleras.",
+    "enlace": "https://www.amazon.es/dp/B08G1HWSW7",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 60,
+    "slug": "cubos-de-almacenaje-plegables-amazon-basics",
+    "nombre": "Cubos de almacenaje plegables Amazon Basics (6 uds)",
+    "marca": "Amazon Basics",
+    "categoria": "orden",
+    "problemas": [
+      "espacio"
+    ],
+    "resumen": "Seis cajas de tela con asas que encajan en estanterías tipo cubo y se pliegan cuando no las usas.",
+    "porQue": "Con estos cubos, la estantería deja de ser un caos de juguetes, cables y ropa: cada cosa en su caja y todo se ve ordenado. Tienen más de 100.000 opiniones.",
+    "pros": [
+      "6 cajas por muy poco",
+      "Encajan en estanterías tipo Kallax",
+      "Se pliegan planas",
+      "Asas para sacarlas"
+    ],
+    "contras": [
+      "Mide tu estantería: son de 26,6 cm",
+      "No aguantan objetos muy pesados"
+    ],
+    "idealPara": "Habitaciones infantiles, armarios y estanterías.",
+    "enlace": "https://www.amazon.es/dp/B071225BBS",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 61,
+    "slug": "organizador-de-cajones-dimj-24-celdas",
+    "nombre": "Organizador de cajones DIMJ (24 celdas)",
+    "marca": "DIMJ",
+    "categoria": "orden",
+    "problemas": [
+      "espacio",
+      "ropa"
+    ],
+    "resumen": "Separadores de tela para cajones: calcetines, ropa interior y cinturones cada uno en su hueco.",
+    "porQue": "Abres el cajón y ves todo de un vistazo, sin revolver. Cabe más ropa y el cajón se mantiene ordenado durante meses.",
+    "pros": [
+      "24 huecos",
+      "Plegable",
+      "Muy barato",
+      "Se ve todo de un vistazo"
+    ],
+    "contras": [
+      "Mide el cajón antes de comprar",
+      "La tela es fina"
+    ],
+    "idealPara": "Cajones de ropa interior, calcetines y accesorios.",
+    "enlace": "https://www.amazon.es/dp/B0B5X4HXM7",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 62,
+    "slug": "amazon-fire-tv-stick-hd",
+    "nombre": "Amazon Fire TV Stick HD",
+    "marca": "Amazon",
+    "categoria": "casa-inteligente",
+    "problemas": [
+      "tele"
+    ],
+    "resumen": "Convierte cualquier tele con HDMI en una smart TV con Netflix, YouTube y mando por voz.",
+    "porQue": "Si tu tele es antigua o sus apps van lentas, este stick es la forma más barata de tener todas las plataformas y canales gratis con un mando que entiende la voz.",
+    "pros": [
+      "Muy fácil de instalar",
+      "Mando por voz con Alexa",
+      "Canales en directo gratis",
+      "El más barato de los Fire TV"
+    ],
+    "contras": [
+      "Es HD: si tu tele es 4K, mira el modelo 4K",
+      "Necesita wifi"
+    ],
+    "idealPara": "Teles antiguas, segunda tele o casas de alquiler.",
+    "enlace": "https://www.amazon.es/dp/B0DJGCX6Q2",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 63,
+    "slug": "termometro-infrarrojo-viproud",
+    "nombre": "Termómetro infrarrojo sin contacto Viproud",
+    "marca": "Viproud",
+    "categoria": "seguridad",
+    "problemas": [
+      "salud"
+    ],
+    "resumen": "Mide la fiebre en la frente en un segundo, sin tocar ni despertar al niño.",
+    "porQue": "Con niños en casa, poder tomar la temperatura en la frente sin despertarlos es una tranquilidad. Guarda las últimas mediciones y avisa con color si hay fiebre.",
+    "pros": [
+      "Medición en 1 segundo",
+      "Sin contacto",
+      "Memoria de mediciones",
+      "Barato"
+    ],
+    "contras": [
+      "Es orientativo: si dudas, confirma con un termómetro de contacto",
+      "Mide siempre a la misma distancia"
+    ],
+    "idealPara": "Familias con bebés y niños.",
+    "enlace": "https://www.amazon.es/dp/B0GJD9K1DM",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 64,
+    "slug": "arrancador-de-bateria-astroai-b8",
+    "nombre": "Arrancador de batería AstroAI B8",
+    "marca": "AstroAI",
+    "categoria": "coche",
+    "problemas": [
+      "coche"
+    ],
+    "resumen": "Arranca el coche cuando la batería está descargada, sin pinzas a otro coche ni esperar a la grúa.",
+    "porQue": "Con el frío, las baterías fallan. Este arrancador cabe en la guantera: conectas las pinzas y arrancas en segundos. Además sirve como batería externa para el móvil.",
+    "pros": [
+      "Arranca sin otro coche",
+      "Cabe en la guantera",
+      "Sirve de batería para el móvil",
+      "Muy bien valorado"
+    ],
+    "contras": [
+      "Cárgalo cada pocos meses",
+      "Comprueba que vale para el motor de tu coche"
+    ],
+    "idealPara": "Coches que duermen en la calle o se usan poco.",
+    "enlace": "https://www.amazon.es/dp/B0FB86S2ZC",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 65,
+    "slug": "cargador-coche-usb-c-iniu-60w",
+    "nombre": "Cargador de coche USB C INIU 60 W",
+    "marca": "INIU",
+    "categoria": "coche",
+    "problemas": [
+      "coche"
+    ],
+    "resumen": "Cargador de mechero con carga rápida para el móvil: llegas con batería aunque uses el GPS.",
+    "porQue": "El GPS y la música gastan mucha batería. Con carga rápida, en un trayecto corto recuperas buena parte. Pequeño, casi no sobresale del mechero.",
+    "pros": [
+      "Carga rápida",
+      "Dos puertos",
+      "Muy pequeño",
+      "Muy barato"
+    ],
+    "contras": [
+      "El cable no viene incluido en todas las versiones",
+      "Mira que tu cable sea USB C"
+    ],
+    "idealPara": "Quien usa el móvil de GPS o viaja a menudo.",
+    "enlace": "https://www.amazon.es/dp/B08VJ2VH2J",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
+  },
+  {
+    "numero": 66,
+    "slug": "rascador-de-hielo-murska",
+    "nombre": "Rascador de hielo para coche Murska",
+    "marca": "Murska",
+    "categoria": "coche",
+    "problemas": [
+      "coche"
+    ],
+    "resumen": "Rascador de hielo con forma especial que limpia el parabrisas en mucho menos tiempo.",
+    "porQue": "Las mañanas de helada se pierden minutos rascando. Este rascador tiene un borde con dientes que rompe el hielo y otro liso que lo retira de una pasada, sin rayar el cristal.",
+    "pros": [
+      "Rompe y retira el hielo",
+      "No raya el cristal",
+      "Muy barato",
+      "Ocupa muy poco"
+    ],
+    "contras": [
+      "Para capas muy gruesas, ayúdate con la calefacción"
+    ],
+    "idealPara": "Coches que duermen en la calle en invierno.",
+    "enlace": "https://www.amazon.es/dp/B00GNXWRVI",
+    "videos": {
+      "tiktok": "",
+      "youtube": ""
+    },
+    "destacado": false,
+    "fecha": "2026-11-28"
   }
 ]

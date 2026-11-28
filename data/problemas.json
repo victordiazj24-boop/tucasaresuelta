@@ -50,5 +50,13 @@
   {
     "slug": "coche",
     "nombre": "Todo listo en el coche"
+  },
+  {
+    "slug": "frio",
+    "nombre": "Pasar frío en casa"
+  },
+  {
+    "slug": "tele",
+    "nombre": "Tele antigua sin apps"
   }
 ]
