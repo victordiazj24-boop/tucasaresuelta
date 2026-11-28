@@ -44,6 +44,52 @@
     ]
   },
   {
+    "ruta": "guias/preparar-la-casa-y-el-coche-para-el-invierno.html",
+    "titulo": "Cómo preparar la casa y el coche para el invierno sin gastar mucho",
+    "descripcion": "Productos baratos para pasar menos frío en casa, ahorrar en calefacción, secar la ropa dentro y que el coche arranque las mañanas de helada.",
+    "intro": "En invierno la factura sube, la ropa no seca y el coche amanece helado. Con unos pocos productos baratos se nota muchísimo: calor donde estás, sin corrientes de aire, sin humedad y sin perder diez minutos rascando el parabrisas.",
+    "productos": [
+      59,
+      58,
+      33,
+      40,
+      10,
+      31,
+      64,
+      66,
+      43
+    ],
+    "fecha": "2026-11-28",
+    "secciones": [
+      {
+        "titulo": "Calienta a la persona, no toda la casa",
+        "texto": "Lo más barato para no pasar frío es calentar justo donde estás: una manta eléctrica en el sofá o la cama gasta muy poco, y una bolsa de agua caliente no gasta nada. El calefactor, mejor en ratos cortos y en habitaciones pequeñas como el baño.\n\nAntes de encender nada, tapa las corrientes: un burlete bajo la puerta evita que se escape el calor y se nota desde el primer día."
+      },
+      {
+        "titulo": "La ropa dentro de casa sin humedad",
+        "texto": "Tender dentro sube mucho la humedad y acaba saliendo moho. Un tendedero plegable junto a un deshumidificador seca la colada antes y mantiene paredes y ventanas sin condensación."
+      },
+      {
+        "titulo": "El coche, listo para las heladas",
+        "texto": "El frío es el peor enemigo de la batería: un arrancador en la guantera te saca de un apuro sin depender de nadie. Un buen rascador quita el hielo en un minuto, y desde 2026 la luz V16 conectada es obligatoria en España."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Qué gasta menos, una manta eléctrica o un calefactor?",
+        "a": "La manta eléctrica, con mucha diferencia: suele gastar entre 60 y 120 W, mientras que un calefactor usa 1.000 o 2.000 W. Para estar en el sofá o en la cama, la manta es lo más barato."
+      },
+      {
+        "q": "¿Cómo secar la ropa dentro de casa en invierno?",
+        "a": "Con un tendedero de alas en la habitación más ventilada y un deshumidificador cerca. Así seca antes y no aparecen manchas de humedad en las paredes."
+      },
+      {
+        "q": "¿Qué hago si el coche no arranca por el frío?",
+        "a": "Si la batería está baja, un arrancador portátil lo arranca en segundos sin necesidad de otro coche. Después, conduce al menos 20 minutos para que se recargue."
+      }
+    ]
+  },
+  {
     "ruta": "guias/acabar-con-la-humedad-en-casa.html",
     "titulo": "Cómo acabar con la humedad y el moho en casa",
     "descripcion": "Los aparatos que de verdad funcionan contra la humedad, la condensación en las ventanas y el olor a cerrado.",
@@ -95,7 +141,8 @@
       1,
       12,
       9,
-      11
+      11,
+      55
     ],
     "fecha": "2026-10-21",
     "secciones": [
@@ -117,7 +164,8 @@
         "q": "¿Las sartenes de mango desmontable valen para inducción?",
         "a": "Muchos juegos sí, pero no todos. Comprueba en la ficha de Amazon que el modelo que eliges indica compatibilidad con inducción."
       }
-    ]
+    ],
+    "actualizada": "2026-11-28"
   },
   {
     "ruta": "guias/limpiar-la-casa-en-la-mitad-de-tiempo.html",
@@ -131,7 +179,9 @@
       19,
       20,
       21,
-      7
+      7,
+      56,
+      57
     ],
     "fecha": "2026-10-21",
     "secciones": [
@@ -153,7 +203,8 @@
         "q": "¿La limpieza a vapor sirve para todos los suelos?",
         "a": "No. Va muy bien en baldosa, gres y juntas, pero no se recomienda en madera sin sellar ni en algunos laminados. Mira las indicaciones de tu suelo."
       }
-    ]
+    ],
+    "actualizada": "2026-11-28"
   },
   {
     "ruta": "guias/ganar-espacio-en-casa.html",
@@ -168,7 +219,9 @@
       8,
       16,
       4,
-      31
+      31,
+      60,
+      61
     ],
     "fecha": "2026-10-21",
     "secciones": [
@@ -190,7 +243,8 @@
         "q": "¿Cuánto espacio se gana con perchas finas?",
         "a": "Bastante: ocupan mucho menos que las de plástico o madera y la ropa no resbala, así que caben muchas más prendas en la misma barra."
       }
-    ]
+    ],
+    "actualizada": "2026-11-28"
   },
   {
     "ruta": "guias/casa-inteligente-barata.html",
@@ -268,7 +322,8 @@
       46,
       52,
       43,
-      34
+      34,
+      63
     ],
     "fecha": "2026-10-22",
     "secciones": [
@@ -295,7 +350,7 @@
         "a": "Es orientativo. Sirve para salir de dudas, pero no sustituye a un control oficial. Lo más seguro es no conducir si has bebido."
       }
     ],
-    "actualizada": "2026-10-22"
+    "actualizada": "2026-11-28"
   },
   {
     "ruta": "guias/regalos-utiles-y-baratos-para-casa.html",
@@ -312,7 +367,12 @@
       16,
       25,
       24,
-      21
+      21,
+      54,
+      58,
+      62,
+      63,
+      65
     ],
     "fecha": "2026-10-22",
     "secciones": [
@@ -334,7 +394,8 @@
         "q": "¿Llegará a tiempo para Navidad?",
         "a": "Depende del vendedor y del envío. En la página de Amazon de cada producto ves la fecha de entrega estimada antes de comprar."
       }
-    ]
+    ],
+    "actualizada": "2026-11-28"
   },
   {
     "ruta": "guias/coche-siempre-a-punto.html",
@@ -348,7 +409,10 @@
       49,
       48,
       44,
-      34
+      34,
+      64,
+      65,
+      66
     ],
     "fecha": "2026-10-22",
     "secciones": [
@@ -370,6 +434,7 @@
         "q": "¿Es legal llevar el móvil en un soporte?",
         "a": "Sí, siempre que esté fijo, no tape la visión y no lo manipules mientras conduces."
       }
-    ]
+    ],
+    "actualizada": "2026-11-28"
   }
 ]
