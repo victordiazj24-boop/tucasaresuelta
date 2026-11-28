@@ -383,6 +383,8 @@ if (fs.existsSync(path.join(ROOT, "src/img"))) fs.cpSync(path.join(ROOT, "src/im
 fs.writeFileSync(path.join(OUT, "favicon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#ea580c"/><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15 16 7l10 8"/><path d="M9 14v11h14V14"/><path d="m12.5 19.5 2.5 2.5 4.5-4.5"/></g></svg>`);
 fs.writeFileSync(path.join(OUT, "CNAME"), new URL(cfg.dominio).hostname + "\n");
 fs.writeFileSync(path.join(OUT, ".nojekyll"), "");
+// Archivo de verificación de Google Search Console (no borrar).
+fs.writeFileSync(path.join(OUT, "google80391b9631e4f0aa.html"), "google-site-verification: google80391b9631e4f0aa.html");
 fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /herramienta.html\nDisallow: /preview.html\nSitemap: ${cfg.dominio}/sitemap.xml\n`);
 const today = new Date().toISOString().slice(0, 10);
 const urls = pages.map(([f]) => f).filter((f) => !["preview.html", "404.html", "herramienta.html"].includes(f));
