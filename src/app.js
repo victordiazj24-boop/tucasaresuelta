@@ -41,7 +41,7 @@
     cards.forEach((c) => {
       const name = c.dataset.name.normalize("NFD").replace(/[̀-ͯ]/g, "");
       const probs = c.dataset.prob.split(" ");
-      const ok = (!state.cat || c.dataset.cat === state.cat)
+      const ok = (!state.cat || (state.cat === "__new" ? c.dataset.new === "1" : c.dataset.cat === state.cat))
         && (!state.probs.size || probs.some((p) => state.probs.has(p)))
         && (!q || q.split(/\s+/).every((w) => name.includes(w) || probs.some((p) => p.includes(w))))
         && (!state.fav || favs.has(+c.dataset.num));
@@ -140,6 +140,46 @@
     const m = (location.hash.match(/^#n(\d+)$/) || [])[1] || new URLSearchParams(location.search).get("n");
     if (m) { $("#numinput").value = m; findNum(m); }
   }
+
+  // ---- Compartir ficha (WhatsApp, Telegram… o copiar enlace) ----
+  document.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-share]"); if (!b) return;
+    const data = { title: b.dataset.share, text: b.dataset.share + " · Casa Resuelta", url: location.href.split("#")[0] };
+    track("compartir", { producto: b.dataset.share });
+    if (navigator.share) { try { await navigator.share(data); } catch {} return; }
+    try { await navigator.clipboard.writeText(data.url); const t = b.lastChild.textContent; b.lastChild.textContent = " Enlace copiado"; setTimeout(() => (b.lastChild.textContent = t), 1600); }
+    catch { window.open("https://wa.me/?text=" + encodeURIComponent(data.text + " " + data.url), "_blank", "noopener"); }
+  });
+
+  // ---- Barra de compra fija en la ficha (aparece al bajar del botón principal) ----
+  const bar = $("#buybar"), main = $("#maincta");
+  if (bar && main && "IntersectionObserver" in window) {
+    new IntersectionObserver(([en]) => {
+      const show = !en.isIntersecting && en.boundingClientRect.top < 0;
+      bar.classList.toggle("on", show); bar.setAttribute("aria-hidden", show ? "false" : "true");
+    }).observe(main);
+  }
+
+  // ---- Cabecera: en el móvil se esconde al bajar y vuelve al subir ----
+  const top = $(".top");
+  if (top) {
+    let lastY = scrollY, ticking = false;
+    addEventListener("scroll", () => {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(() => {
+        const y = scrollY;
+        top.classList.toggle("tuck", y > 160 && y > lastY && !(document.activeElement && document.activeElement.id === "q"));
+        lastY = y; ticking = false;
+      });
+    }, { passive: true });
+  }
+
+  // ---- Botón para volver arriba ----
+  const up = document.createElement("button");
+  up.className = "totop"; up.type = "button"; up.setAttribute("aria-label", "Volver arriba"); up.innerHTML = "↑";
+  up.addEventListener("click", () => scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }));
+  document.body.appendChild(up);
+  addEventListener("scroll", () => up.classList.toggle("on", scrollY > 1200), { passive: true });
 
   // ---- Herramienta para añadir productos ----
   const tool = $("#tool");

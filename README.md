@@ -31,6 +31,8 @@ Reglas sencillas:
 - Las guías y categorías admiten `"secciones"` (título y texto) y `"faq"` (preguntas y respuestas). Es el texto que más ayuda a salir en Google.
 - Cuando publiques el TikTok o el Short, pega su enlace en `videos.tiktok` / `videos.youtube` y vuelve a generar: aparecerá un botón en la ficha.
 - **Imagen (opcional):** usa la imagen que da SiteStripe (pestaña "Imagen") o una foto tuya en `src/img/` y escribe `"imagen": "assets/img/nombre.jpg"`. No descargues fotos de Amazon a mano: sus normas lo prohíben.
+- **Fotos:** guarda la foto en `src/img/<slug>.webp` (800×450) y una copia pequeña de 480 px en `src/img/sm/<slug>.webp` (el móvil carga la pequeña, que pesa la mitad). Si un producto aún no tiene foto, la web muestra un hueco naranja con el icono de su sección.
+- Los productos con `fecha` de los últimos 30 días salen con la etiqueta **Nuevo** y en el filtro **Novedades** de la portada.
 - **No pongas precios.** Amazon solo permite mostrarlos si se actualizan automáticamente; por eso los botones dicen "Ver precio en Amazon".
 
 ## Publicar
@@ -46,6 +48,7 @@ Después de publicar, da de alta `https://www.tucasaresuelta.com/sitemap.xml` en
 
 ## Páginas que genera
 
+- Las fuentes van dentro de la web (`src/fonts/`), sin pedirlas a Google: carga más rápido.
 - Portada con buscador, filtros por problema y categoría, favoritos y comparador de hasta 3 productos.
 - Una ficha por producto (`producto/…`), una página por categoría (`categoria/…`) y una por guía.
 - `videos.html`: la página para el enlace de la bio de TikTok y YouTube. Se puede enlazar directa a un producto con `videos.html#n7`.
