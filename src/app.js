@@ -26,9 +26,12 @@
   });
   paintFavs();
 
-  // Clics a Amazon (para Google Analytics si se instala)
+  // Clics a Amazon (GoatCounter, y Google Analytics si se instala)
   document.addEventListener("click", (e) => {
-    const a = e.target.closest("[data-buy]"); if (a) track("clic_amazon", { producto: +a.dataset.buy });
+    const a = e.target.closest("[data-buy]"); if (!a) return;
+    track("clic_amazon", { producto: +a.dataset.buy });
+    // GoatCounter: cada clic a Amazon sale en el panel como "amazon-NN"
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "amazon-" + pad(+a.dataset.buy), title: "Clic a Amazon Nº " + pad(+a.dataset.buy), event: true }); } catch {}
   });
 
   // ---- Catálogo de portada ----
