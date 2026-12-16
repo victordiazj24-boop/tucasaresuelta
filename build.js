@@ -262,6 +262,20 @@ ${faq.length ? `<h2>Preguntas frecuentes</h2>${faq.map((x) => `<h3>${esc(x.q)}</
 }
 const faqLd = (o) => (o.faq && o.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: o.faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })) }] : []);
 
+// Datos, comparativa y fuente de las fichas ampliadas (campos opcionales en productos.json)
+const fechaEs = (f) => new Date(f + "T12:00:00Z").toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Madrid" });
+function detalle(p, base) {
+  const d = p.datos || [], c = p.comparativa;
+  let h = "";
+  if (d.length) h += `<section class="band"><div class="wrap prose"><h2>Características</h2>
+<table class="datos"><tbody>${d.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table>
+${p.fuente ? `<p class="muted">Fuente: ${esc(p.fuente)}. Revisado el ${fechaEs(p.revisado)}. No hemos probado este producto: resumimos sus datos y para qué sirve.</p>` : ""}</div></section>`;
+  if (c) h += `<section class="band"><div class="wrap prose"><h2>${esc(c.titulo)}</h2>
+<div class="tabla"><table class="datos"><thead><tr><td></td>${c.columnas.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${c.filas.map(([k, ...v]) => `<tr><th scope="row">${esc(k)}</th>${v.map((x) => `<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+${c.nota ? `<p>${esc(c.nota)}</p>` : ""}${(c.productos || []).filter((n) => n !== p.numero).map((n) => `<p><a href="${base}producto/${byNum(n).slug}.html">Ver la ficha de ${esc(byNum(n).nombre)}</a></p>`).join("")}</div></section>`;
+  return h;
+}
+
 // Fichas de producto
 for (const p of prods) {
   const base = "../";
@@ -285,17 +299,20 @@ for (const p of prods) {
         <div class="pc-con"><h3>A tener en cuenta</h3><ul>${(p.contras || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
       </div>
       ${p.idealPara ? `<p class="ideal"><strong>Ideal para:</strong> ${esc(p.idealPara)}</p>` : ""}
+      ${p.noEsPara ? `<p class="ideal"><strong>No es para:</strong> ${esc(p.noEsPara)}</p>` : ""}
       ${p.videos && (p.videos.tiktok || p.videos.youtube) ? `<div class="pd-cta">${p.videos.tiktok ? `<a class="btn btn-ghost" href="${esc(p.videos.tiktok)}" target="_blank" rel="noopener">Ver en TikTok</a>` : ""}${p.videos.youtube ? `<a class="btn btn-ghost" href="${esc(p.videos.youtube)}" target="_blank" rel="noopener">Ver en YouTube</a>` : ""}</div>` : ""}
       ${inGuides.length ? `<p class="muted">Aparece en: ${inGuides.map((g) => `<a href="${base}${g.ruta}">${esc(g.titulo)}</a>`).join(" · ")}</p>` : ""}
     </div>
   </div>
 </div>
 <div class="buybar" id="buybar" aria-hidden="true"><div class="buybar-name"><span class="eyebrow">Nº ${num2(p.numero)}</span><strong>${esc(p.nombre)}</strong></div>${buyBtn(p, "", "Ver precio")}</div>
+${detalle(p, base)}
+${extra(p)}
 ${related.length ? `<section class="band"><div class="wrap"><div class="band-head"><h2>También te puede interesar</h2></div><div class="grid">${related.map((x) => card(x, base)).join("")}</div></div></section>` : ""}`;
   const jsonld = { "@context": "https://schema.org", "@type": "Product", name: p.nombre, description: p.resumen, brand: { "@type": "Brand", name: p.marca }, category: c.nombre };
   if (p.imagen) jsonld.image = /^https?:/.test(p.imagen) ? p.imagen : `${cfg.dominio}/${p.imagen}`;
   const img = p.imagen && !/</.test(p.imagen) ? p.imagen : "";
-  add(`producto/${p.slug}.html`, layout({ title: p.nombre, fullTitle: `${p.nombre}: opinión, ventajas y desventajas`, description: `${p.resumen} Lo mejor, lo que hay que tener en cuenta y para quién es.`, base, canonical: `producto/${p.slug}.html`, body, image: img, type: "article", jsonld: [jsonld, crumbsLd([["Inicio", ""], [c.nombre, `categoria/${c.slug}.html`], [p.nombre, `producto/${p.slug}.html`]])] }));
+  add(`producto/${p.slug}.html`, layout({ title: p.nombre, fullTitle: p.tituloSeo || `${p.nombre}: opinión, ventajas y desventajas`, description: p.descripcionSeo || `${p.resumen} Lo mejor, lo que hay que tener en cuenta y para quién es.`, base, canonical: `producto/${p.slug}.html`, body, image: img, type: "article", jsonld: [jsonld, crumbsLd([["Inicio", ""], [c.nombre, `categoria/${c.slug}.html`], [p.nombre, `producto/${p.slug}.html`]]), ...faqLd(p)] }));
   for (const old of p.slugsAnteriores || []) {
     const to = `${p.slug}.html`;
     redirects.push([`producto/${old}.html`, `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>${esc(p.nombre)}</title><link rel="canonical" href="${cfg.dominio}/producto/${to}"><meta http-equiv="refresh" content="0; url=${to}"></head><body><a href="${to}">${esc(p.nombre)}</a></body></html>`]);

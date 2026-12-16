@@ -489,16 +489,18 @@
       "espacio",
       "comida"
     ],
-    "resumen": "Juego de botes apilables para pasta, arroz, cereales o harina que cierran sin dejar pasar aire.",
+    "resumen": "Set de 24 botes apilables con tapa hermética para pasta, arroz, harina o cereales: 33,6 litros en tres tamaños.",
     "porQue": "La despensa se ve ordenada, los alimentos no se ablandan ni cogen bichos y sabes de un vistazo lo que te queda.",
     "pros": [
-      "Alimentos frescos durante más tiempo",
-      "Despensa ordenada y a la vista",
-      "Apilables"
+      "Tres tamaños: 2 L, 1,4 L y 0,8 L",
+      "33,6 litros en total, para organizar una despensa entera",
+      "Plástico sin BPA, transparente y apilable",
+      "Incluye 24 etiquetas y rotulador"
     ],
     "contras": [
-      "Mide las baldas antes de elegir tamaño",
-      "Algunos juegos no van al lavavajillas"
+      "No hay ningún bote de más de 2 litros",
+      "Son muchos botes si solo quieres guardar tres o cuatro cosas",
+      "Confirma en la página del vendedor si van al lavavajillas"
     ],
     "idealPara": "Despensas desordenadas y familias que compran a granel.",
     "enlace": "https://www.amazon.es/dp/B0967WM727",
@@ -512,7 +514,103 @@
     "slugsAnteriores": [
       "botes-hermeticos-despensa"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "Botes Vtopmart (set de 24): tamaños, litros y qué cabe en cada uno",
+    "descripcionSeo": "El set de 24 botes Vtopmart trae 6 de 2 L, 12 de 1,4 L y 6 de 0,8 L: 33,6 litros. Qué guardar en cada uno, qué medir antes y para quién no es.",
+    "noEsPara": "Quien compra sacos de 5 kg o solo necesita unos pocos botes.",
+    "datos": [
+      [
+        "Botes",
+        "24, con sus tapas"
+      ],
+      [
+        "Medianos",
+        "6 de 2 litros"
+      ],
+      [
+        "Pequeños",
+        "12 de 1,4 litros"
+      ],
+      [
+        "Mini",
+        "6 de 0,8 litros"
+      ],
+      [
+        "Capacidad total",
+        "33,6 litros"
+      ],
+      [
+        "Material",
+        "Plástico sin BPA"
+      ],
+      [
+        "Incluye",
+        "24 etiquetas y un rotulador"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Qué cabe en cada bote",
+        "texto": "Como orientación, en un litro caben unos 800 g de arroz o de azúcar y unos 550 g de harina. Cambia un poco según el producto y lo que lo aprietes.\n\nBote de 2 litros: 1 kg de harina, justo, o 1 kg de arroz con hueco de sobra. Bote de 1,4 litros: 1 kg de arroz o de azúcar, justo, o unos 700 g de harina. Bote de 0,8 litros: frutos secos, pan rallado, café o semillas."
+      },
+      {
+        "titulo": "Qué medir antes de comprarlos",
+        "texto": "Mide el alto libre entre baldas y el fondo del armario, y compáralos con las medidas de cada bote que da el vendedor. Para apilar dos, suma sus alturas y deja 2 o 3 cm para poder sacarlos.\n\nCuenta también lo que tienes en la despensa. Con 24 botes se organiza una cocina familiar, pero en una cocina pequeña quizá te sobre la mitad."
+      },
+      {
+        "titulo": "Para que los alimentos aguanten bien",
+        "texto": "Lávalos y sécalos del todo antes de llenarlos: una gota de agua basta para que la harina se apelmace. Apunta en la etiqueta la fecha de caducidad, porque al tirar el paquete se pierde. Y acaba lo viejo antes de rellenar, en vez de echar lo nuevo encima."
+      }
+    ],
+    "comparativa": {
+      "titulo": "¿Botes herméticos u organizadores abiertos?",
+      "columnas": [
+        "Botes Vtopmart",
+        "Organizadores KICHLY"
+      ],
+      "filas": [
+        [
+          "Para qué",
+          "Alimentos secos a granel",
+          "Agrupar envases en nevera y despensa"
+        ],
+        [
+          "Cierre hermético",
+          "Sí",
+          "No es su función"
+        ],
+        [
+          "Piezas",
+          "24",
+          "8"
+        ],
+        [
+          "Mejor si",
+          "Quieres que la harina o los cereales no se ablanden",
+          "Quieres ver lo que tienes sin rebuscar"
+        ]
+      ],
+      "productos": [
+        15,
+        8
+      ]
+    },
+    "faq": [
+      {
+        "q": "¿Cuántos litros tiene el set de 24 botes Vtopmart?",
+        "a": "33,6 litros: 6 botes de 2 litros, 12 de 1,4 litros y 6 de 0,8 litros."
+      },
+      {
+        "q": "¿Cabe un kilo de harina?",
+        "a": "Sí, en los de 2 litros. En los de 1,4 litros caben unos 700 g, así que un kilo entero no entra."
+      },
+      {
+        "q": "¿Sirven para líquidos?",
+        "a": "Están pensados para alimentos secos. Para líquidos, mejor un recipiente hecho para eso."
+      }
+    ],
+    "fuente": "Datos del vendedor para este mismo set",
+    "revisado": "2026-12-16"
   },
   {
     "numero": 16,
@@ -763,16 +861,18 @@
     "problemas": [
       "espacio"
     ],
-    "resumen": "Cajas planas con tapa para guardar ropa de temporada o mantas debajo de la cama.",
+    "resumen": "Tres cajas de tela plegables de 65 litros, con cremallera y ventana transparente, para guardar ropa y mantas bajo la cama.",
     "porQue": "El hueco bajo la cama es el armario que no usas. Guardas la ropa de verano en invierno y al revés, y libras medio armario.",
     "pros": [
-      "Aprovechas un espacio muerto",
-      "Protegen del polvo",
-      "Asas para sacarlas fácil"
+      "65 litros cada una, 195 en total",
+      "Solo 15 cm de alto",
+      "Ventana transparente para ver lo que hay dentro",
+      "Se pliegan cuando no las usas"
     ],
     "contras": [
-      "Mide la altura bajo tu cama",
-      "Las de tela se deforman si las llenas mucho"
+      "Son de tela: no protegen de golpes ni de una inundación",
+      "Sin ruedas: hay que tirar del asa",
+      "Si las llenas demasiado, se abomban y rozan con la cama"
     ],
     "idealPara": "Pisos pequeños y dormitorios sin armario grande.",
     "enlace": "https://www.amazon.es/dp/B0BCVF3FQL",
@@ -786,7 +886,99 @@
     "slugsAnteriores": [
       "cajas-de-almacenaje-bajo-cama"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "Cajas bajo la cama Lifewit 65 L: medidas y qué cabe",
+    "descripcionSeo": "Pack de 3 cajas de tela Lifewit de 65 L para debajo de la cama: 90 × 48 × 15 cm. Qué altura necesitas, qué guardar y cuándo elegir bolsas de vacío.",
+    "noEsPara": "Camas con menos de 15 cm libres, canapés cerrados o cosas frágiles.",
+    "datos": [
+      [
+        "Cajas",
+        "3"
+      ],
+      [
+        "Capacidad",
+        "65 litros cada una"
+      ],
+      [
+        "Medidas",
+        "90 × 48 × 15 cm"
+      ],
+      [
+        "Material",
+        "Tela gris, con ventana de PVC"
+      ],
+      [
+        "Cierre",
+        "Cremallera"
+      ],
+      [
+        "Asas",
+        "Sí, reforzadas"
+      ],
+      [
+        "Plegables",
+        "Sí"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Mide esto antes de comprarlas",
+        "texto": "Altura: mide desde el suelo hasta la parte más baja del somier, incluidas las patas centrales y los travesaños. Necesitas más de 15 cm; con 17 o 18 entran y salen sin rozar.\n\nLargo y ancho: en una cama de 135 × 190 cm sin pata central caben las tres si las metes a lo ancho, una junto a otra, porque ocupan 144 cm de los 190 de largo. Cada una entra 90 cm hacia dentro. En una cama de 90 cm pasa lo mismo, pero quedan justas de un lado a otro."
+      },
+      {
+        "titulo": "Qué guardar y qué no",
+        "texto": "Van bien para jerséis, sábanas, toallas, mantas y edredones finos. Un edredón nórdico grueso puede llenar una caja él solo.\n\nGuarda la ropa limpia y totalmente seca: si queda humedad, al sacarla olerá a cerrado. Si el suelo es frío o tienes problemas de humedad, añade un absorbehumedad y ábrelas de vez en cuando."
+      }
+    ],
+    "comparativa": {
+      "titulo": "¿Cajas bajo la cama o bolsas de vacío?",
+      "columnas": [
+        "Cajas Lifewit",
+        "Bolsas SUOCO"
+      ],
+      "filas": [
+        [
+          "Para qué",
+          "Ropa que sacas varias veces al año",
+          "Edredones y ropa que no tocas en meses"
+        ],
+        [
+          "Volumen",
+          "No lo reduce",
+          "Lo reduce mucho"
+        ],
+        [
+          "Arrugas",
+          "Pocas, si doblas bien",
+          "La ropa sale arrugada"
+        ],
+        [
+          "Sacar una prenda",
+          "Abres la cremallera y ya está",
+          "Hay que volver a hacer el vacío"
+        ]
+      ],
+      "productos": [
+        23,
+        25
+      ]
+    },
+    "faq": [
+      {
+        "q": "¿Cuánto miden las cajas Lifewit de 65 litros?",
+        "a": "90 cm de largo, 48 cm de ancho y 15 cm de alto cada una. El pack trae tres."
+      },
+      {
+        "q": "¿Son rígidas?",
+        "a": "No, son de tela y se pliegan. Aguantan bien ropa y mantas, pero no protegen cosas frágiles."
+      },
+      {
+        "q": "¿Cabe un edredón?",
+        "a": "Uno fino o de entretiempo, sí. Uno nórdico grueso de cama grande puede no caber o abombar la caja; para ese van mejor las bolsas de vacío."
+      }
+    ],
+    "fuente": "Datos del vendedor para este mismo pack",
+    "revisado": "2026-12-16"
   },
   {
     "numero": 24,
@@ -931,18 +1123,20 @@
     "problemas": [
       "humedad"
     ],
-    "resumen": "Pequeño medidor que te dice la humedad real de cada habitación.",
+    "resumen": "Medidor pequeño que muestra la temperatura y la humedad de la habitación, con una cara que indica si el ambiente es seco, cómodo o húmedo.",
     "porQue": "Por encima del 60 % de humedad empieza el moho. Con un medidor sabes cuándo ventilar o encender el deshumidificador, antes de que salgan manchas.",
     "pros": [
-      "Sabes la humedad real",
-      "Muy barato",
-      "Pantalla grande y fácil de leer"
+      "Precisión de ±2 % entre el 30 % y el 80 % de humedad",
+      "Se actualiza cada 10 segundos",
+      "De pie, con imán o colgado",
+      "Usa una sola pila AAA"
     ],
     "contras": [
-      "Funciona con pila",
-      "No guarda el historial en el móvil"
+      "La pantalla no tiene luz: de noche no se ve",
+      "Sin Bluetooth ni historial en el móvil",
+      "Mide solo la habitación donde está"
     ],
-    "idealPara": "Pisos con problemas de humedad.",
+    "idealPara": "Comprobar si una habitación tiene demasiada humedad y saber cuándo ventilar.",
     "enlace": "https://link.amazon/B07XI0L4X",
     "imagen": "assets/img/termohigrometro-thermopro-tp49.webp",
     "videos": {
@@ -954,7 +1148,122 @@
     "slugsAnteriores": [
       "sensor-de-temperatura-y-humedad"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "ThermoPro TP49: precisión, medidas y diferencias con el TP50",
+    "descripcionSeo": "Termohigrómetro ThermoPro TP49: precisión de ±2-3 % en humedad, 1 pila AAA, imán y soporte. En qué se diferencia del TP50 y cuándo elegir otro.",
+    "noEsPara": "Quien quiere ver gráficas en el móvil o controlar varias habitaciones a distancia.",
+    "datos": [
+      [
+        "Modelo",
+        "TP49"
+      ],
+      [
+        "Temperatura",
+        "De −50 a 70 °C"
+      ],
+      [
+        "Precisión de temperatura",
+        "Alrededor de ±0,5 °C"
+      ],
+      [
+        "Humedad",
+        "Del 10 % al 99 %"
+      ],
+      [
+        "Precisión de humedad",
+        "±2 % entre el 30 % y el 80 %; ±3 % fuera de ahí"
+      ],
+      [
+        "Actualización",
+        "Cada 10 segundos"
+      ],
+      [
+        "Pila",
+        "1 AAA"
+      ],
+      [
+        "Medidas",
+        "5,6 × 6,6 × 1,5 cm"
+      ],
+      [
+        "Colocación",
+        "Sobre la mesa, con imán o colgado"
+      ],
+      [
+        "Luz de pantalla",
+        "No"
+      ],
+      [
+        "Conexión con el móvil",
+        "No"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Qué humedad es buena en casa",
+        "texto": "Como referencia, entre el 40 % y el 60 % se está bien. Si pasa a menudo del 60 %, aumenta el riesgo de moho, sobre todo en paredes frías. Por debajo del 30 % el aire está muy seco y se puede notar en la garganta y la piel.\n\nUn dato suelto dice poco, porque la humedad sube al ducharse, cocinar o tender dentro. Mira el medidor varios días, por la mañana y por la noche."
+      },
+      {
+        "titulo": "Dónde ponerlo para que mida bien",
+        "texto": "Ponlo a la altura a la que haces vida, lejos de la ventana, el radiador y el sol directo. Si sospechas de una esquina con manchas, mide primero en el centro de la habitación y luego junto a esa pared: si hay mucha diferencia, el problema está ahí.\n\nAl cambiarlo de sitio, espera un rato antes de fiarte del número."
+      }
+    ],
+    "comparativa": {
+      "titulo": "ThermoPro TP49 o TP50",
+      "columnas": [
+        "TP49",
+        "TP50"
+      ],
+      "filas": [
+        [
+          "Precisión de humedad",
+          "±2-3 %",
+          "±2-3 %"
+        ],
+        [
+          "Margen de temperatura",
+          "−50 a 70 °C",
+          "−50 a 70 °C"
+        ],
+        [
+          "Actualización",
+          "10 segundos",
+          "10 segundos"
+        ],
+        [
+          "Pila",
+          "1 AAA",
+          "1 AAA"
+        ],
+        [
+          "Luz de pantalla",
+          "No",
+          "No"
+        ],
+        [
+          "Tamaño",
+          "5,6 × 6,6 × 1,5 cm",
+          "5,6 × 6,6 × 1,5 cm"
+        ]
+      ],
+      "nota": "Según la tabla del propio fabricante, miden igual. Salvo que prefieras el diseño del TP50, elige el que esté más barato ese día. Si quieres ver los datos en el móvil, busca un modelo con Bluetooth, como el TP357."
+    },
+    "faq": [
+      {
+        "q": "¿Qué diferencia hay entre el ThermoPro TP49 y el TP50?",
+        "a": "En precisión, margen de medida, pila y tamaño, el fabricante da los mismos datos para los dos. Por eso conviene decidir por el precio y por cuál te gusta más."
+      },
+      {
+        "q": "¿Qué pila usa el TP49?",
+        "a": "Una pila AAA."
+      },
+      {
+        "q": "¿Es lo mismo ThermoPro que TempPro?",
+        "a": "Sí. La marca ha empezado a llamarse TempPro en algunos países, así que puedes encontrar el mismo modelo con cualquiera de los dos nombres."
+      }
+    ],
+    "fuente": "Web del fabricante (TempPro, antes ThermoPro)",
+    "revisado": "2026-12-16"
   },
   {
     "numero": 29,
@@ -1417,13 +1726,15 @@
     "resumen": "Avisa si hay monóxido, el gas que no huele y que sueltan calderas, estufas y braseros.",
     "porQue": "El monóxido de carbono no se ve ni se huele y es muy peligroso. Si tienes caldera, calentador o estufa de gas o leña, es imprescindible.",
     "pros": [
-      "Alarma muy sonora",
-      "Pantalla con el nivel de CO",
-      "Funciona a pilas, sin cables"
+      "Alarma de 85 dB a 3 metros",
+      "Pantalla con el nivel de CO en ppm",
+      "Pila de 9 V que cambias tú, sin cables",
+      "Avisa cuando la pila se agota y cuando termina su vida útil"
     ],
     "contras": [
-      "No detecta humo: es un aparato distinto",
-      "Hay que cambiarlo cuando caduca el sensor"
+      "No detecta humo ni fugas de gas natural o butano",
+      "Mide a partir de 30 ppm: no sirve para vigilar niveles bajos",
+      "Conviene probarlo cada semana con el botón"
     ],
     "idealPara": "Casas con caldera o calentador de gas, chimenea o estufa.",
     "enlace": "https://www.amazon.es/dp/B08285N9DZ",
@@ -1437,7 +1748,114 @@
     "slugsAnteriores": [
       "detector-monoxido-de-carbono"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "X-Sense CO03B: detector de monóxido, pila, medidas y dónde ponerlo",
+    "descripcionSeo": "Detector de monóxido X-Sense CO03B: pila de 9 V, alarma de 85 dB, pantalla en ppm. Dónde colocarlo, qué significan sus avisos y para quién no es.",
+    "noEsPara": "Quien busca un detector de humo o de fugas de gas. Son aparatos distintos.",
+    "datos": [
+      [
+        "Modelo",
+        "CO03B"
+      ],
+      [
+        "Qué detecta",
+        "Solo monóxido de carbono (CO)"
+      ],
+      [
+        "Sensor",
+        "Electroquímico"
+      ],
+      [
+        "Margen de medida",
+        "De 30 a 999 ppm"
+      ],
+      [
+        "Alarma",
+        "85 dB a 3 metros"
+      ],
+      [
+        "Alimentación",
+        "Pila alcalina de 9 V, incluida"
+      ],
+      [
+        "Duración de la pila",
+        "De 3 a 5 años, según el fabricante"
+      ],
+      [
+        "Medidas",
+        "12,5 cm de diámetro y 3,8 cm de grosor"
+      ],
+      [
+        "Peso",
+        "196 g"
+      ],
+      [
+        "Temperatura de uso",
+        "De 5 a 40 °C"
+      ],
+      [
+        "Montaje",
+        "Soporte de pared con 2 tornillos y 2 tacos incluidos"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Dónde colocarlo",
+        "texto": "El manual pide ponerlo en la pared, al menos a 1,5 metros del suelo y por debajo del techo. El mejor sitio es cerca de los dormitorios y de la zona donde haces vida, a menos de 6 metros de la caldera, el calentador o la estufa.\n\nNo lo pongas en el garaje, la cocina ni el baño: la humedad, el polvo y los humos pueden afectarle. Si la caldera está en la cocina, colócalo fuera, en la estancia o el pasillo de al lado. Evita también las esquinas, donde el aire se mueve poco."
+      },
+      {
+        "titulo": "Qué significa cada aviso",
+        "texto": "Luz verde que parpadea cada minuto: funciona con normalidad. Luz amarilla con un pitido cada minuto: la pila se agota. Luz amarilla fija y «Err» en la pantalla: está averiado y hay que cambiarlo. «End» en la pantalla: ha terminado su vida útil y toca comprar otro.\n\nLuz roja con alarma continua: hay monóxido. Sal al aire libre con todos los de casa, llama al 112 y no vuelvas a entrar hasta que te digan que es seguro. Dolor de cabeza, mareo y náuseas en varias personas a la vez son una señal típica de intoxicación."
+      },
+      {
+        "titulo": "Antes de comprarlo",
+        "texto": "Comprueba en la página del vendedor o en la caja que la unidad indica la norma europea EN 50291, que es la de los detectores de monóxido para viviendas. No hemos podido confirmarla en la documentación que hemos consultado de este modelo.\n\nEl detector es una protección extra. No sustituye la revisión de la caldera ni tener despejadas las rejillas de ventilación."
+      }
+    ],
+    "comparativa": {
+      "titulo": "¿Detector de monóxido o de humo?",
+      "columnas": [
+        "Monóxido (este)",
+        "Humo"
+      ],
+      "filas": [
+        [
+          "Avisa de",
+          "Monóxido de calderas, estufas y braseros",
+          "Humo de un incendio"
+        ],
+        [
+          "Dónde va",
+          "En la pared, cerca de dormitorios",
+          "Normalmente, en el techo"
+        ],
+        [
+          "¿Uno sustituye al otro?",
+          "No",
+          "No"
+        ]
+      ],
+      "productos": [
+        42,
+        41
+      ]
+    },
+    "faq": [
+      {
+        "q": "¿Qué pila lleva el X-Sense CO03B?",
+        "a": "Una pila alcalina de 9 V, que viene incluida. El fabricante calcula que dura entre 3 y 5 años."
+      },
+      {
+        "q": "¿Detecta fugas de gas butano o natural?",
+        "a": "No. Solo detecta monóxido de carbono, que aparece cuando algo quema mal. Para fugas de gas hace falta otro tipo de detector."
+      },
+      {
+        "q": "¿Lo necesito si toda mi casa es eléctrica?",
+        "a": "Normalmente no, porque el monóxido sale de quemar gas, leña, carbón o gasóleo. Puede tener sentido si hay un garaje unido a la casa o si la caldera de un vecino da a tu vivienda."
+      }
+    ],
+    "fuente": "Manual del X-Sense CO03B",
+    "revisado": "2026-12-16"
   },
   {
     "numero": 43,
@@ -1758,14 +2176,15 @@
     "resumen": "Luces recargables que se encienden solas al pasar: pasillo, escaleras y armarios sin tropezar.",
     "porQue": "Levantarse de noche y buscar el interruptor a oscuras acaba en golpes, sobre todo para niños y mayores. Estas luces se encienden solas al detectar movimiento y se apagan al rato.",
     "pros": [
-      "Pack de 3",
-      "Se cargan por USB, sin cables",
-      "Se pegan con imán o adhesivo",
-      "Se encienden solas y se apagan solas"
+      "Pack de 3, con un cable USB para cada una",
+      "Batería recargable, sin comprar pilas",
+      "Se fijan con imán: las quitas para cargarlas y vuelven a su sitio",
+      "Se encienden y se apagan solas"
     ],
     "contras": [
-      "Luz suave, no ilumina una habitación entera",
-      "Hay que recargarlas cada cierto tiempo"
+      "Luz de apoyo: no ilumina una habitación entera",
+      "Batería de 350 mAh: en un pasillo con mucho paso tendrás que cargarlas a menudo",
+      "Mientras se cargan, esa zona se queda sin luz"
     ],
     "idealPara": "Pasillos, escaleras, armarios y casas con niños o personas mayores.",
     "enlace": "https://link.amazon/B0hbFGYfc",
@@ -1776,7 +2195,66 @@
     "destacado": false,
     "fecha": "2026-10-22",
     "imagen": "assets/img/luces-led-sensor-movimiento-vicloon.webp",
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "Luces LED con sensor Vicloon: batería, colocación y dudas",
+    "descripcionSeo": "Pack de 3 luces LED Vicloon con sensor de movimiento: batería de 350 mAh, carga USB e imán. Dónde ponerlas, cómo gastar menos batería y para quién no son.",
+    "noEsPara": "Iluminar una estancia, usarlas en el exterior o dejarlas encendidas toda la noche.",
+    "datos": [
+      [
+        "Luces",
+        "3"
+      ],
+      [
+        "Batería",
+        "Recargable de 350 mAh en cada luz"
+      ],
+      [
+        "Carga",
+        "USB de 5 V, con 3 cables incluidos"
+      ],
+      [
+        "Sensor",
+        "De movimiento, con encendido y apagado automáticos"
+      ],
+      [
+        "Fijación",
+        "Imán y tiras magnéticas"
+      ],
+      [
+        "Uso",
+        "Interior"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Dónde ponerlas",
+        "texto": "Pasillo: a unos 30 o 50 cm del suelo, para ver dónde pisas sin que te deslumbre. Escalera: una arriba y otra abajo, para que se encienda antes del primer escalón. Armario: en el lateral o bajo una balda, apuntando hacia dentro.\n\nAntes de pegar la tira, sujétala con la mano y pasa por delante para ver si salta a tiempo. Limpia y seca la superficie: en paredes con gotelé o pintura que se desconcha, el adhesivo agarra peor."
+      },
+      {
+        "titulo": "Cómo hacer que dure más la batería",
+        "texto": "Lo que más gasta es que se enciendan sin necesidad. No las pongas donde las active la mascota, una cortina o la gente que pasa por otra habitación. Dentro de un armario duran mucho más que en un pasillo con mucho paso.\n\nCarga las tres el mismo día: así no te encuentras con una apagada justo en la escalera."
+      },
+      {
+        "titulo": "¿Recargables o de pilas?",
+        "texto": "Las recargables compensan si las vas a usar a diario, porque no compras pilas. Las de pilas pueden ser más cómodas en un trastero o un cuadro de luces, donde se encienden unas pocas veces al mes y no quieres acordarte de cargarlas."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Cómo se cargan las luces Vicloon?",
+        "a": "Por USB, con cualquier cargador de 5 V. El pack trae tres cables."
+      },
+      {
+        "q": "¿Hay que hacer agujeros?",
+        "a": "No. Se pega una tira magnética y la luz se sujeta con su imán. En superficies de metal puede ir directamente."
+      },
+      {
+        "q": "¿Cuánto dura la batería?",
+        "a": "Depende de cuántas veces se enciendan al día. El dato que da el vendedor es la capacidad, 350 mAh, que es pequeña: cuenta con cargarlas a menudo si hay mucho paso."
+      }
+    ],
+    "fuente": "Datos del vendedor para este mismo pack",
+    "revisado": "2026-12-16"
   },
   {
     "numero": 53,

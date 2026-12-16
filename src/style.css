@@ -292,3 +292,11 @@ body:has(.tray.on) .totop, body:has(.buybar.on) .totop { bottom: calc(86px + env
   .toolbar { gap: 8px; margin-block: 12px 14px; }
   .toolbar .select, .toolbar .toggle { flex: 1; padding: 10px 12px; }
 }
+
+/* Tablas de las fichas ampliadas */
+.tabla { overflow-x: auto; }
+.datos { border-collapse: collapse; width: 100%; font-size: 1rem; }
+.datos th, .datos td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+.datos tbody th { font-weight: 600; width: 38%; }
+.tabla .datos { min-width: 440px; }
+.tabla .datos tbody th { width: 28%; }
