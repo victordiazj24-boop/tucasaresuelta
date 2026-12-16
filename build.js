@@ -107,7 +107,8 @@ function card(p, base, eager) {
 }
 
 function layout({ data, title, description, base, canonical, body, current = "", jsonld, noindex, preview, image, type = "website", fullTitle: ft }) {
-  const fullTitle = ft || (title === cfg.nombre ? `${cfg.nombre} · ${cfg.eslogan}` : `${title} · ${cfg.nombre}`);
+  // Google corta los títulos largos: la marca solo se añade si cabe
+  const fullTitle = ft || (title === cfg.nombre ? `${cfg.nombre} · ${cfg.eslogan}` : `${title} · ${cfg.nombre}`.length <= 65 ? `${title} · ${cfg.nombre}` : title);
   const ogImage = image ? (/^https?:/.test(image) ? image : `${cfg.dominio}/${image}`) : `${cfg.dominio}/assets/img/compartir.jpg`;
   const navItem = (href, label, key, cls = "") => `<a class="${cls}" href="${base}${href}"${current === key ? ' aria-current="page"' : ""}>${label}</a>`;
   const head = `<title>${esc(preview ? cfg.nombre : fullTitle)}</title>
@@ -276,11 +277,15 @@ ${c.nota ? `<p>${esc(c.nota)}</p>` : ""}${(c.productos || []).filter((n) => n !=
   return h;
 }
 
+const tituloFicha = (n) => [`${n}: opinión, pros y contras`, `${n}: pros y contras`].find((t) => t.length <= 65) || n;
+
 // Fichas de producto
 for (const p of prods) {
   const base = "../";
   const c = catOf(p.categoria);
-  const related = [...prods.filter((x) => x !== p && x.categoria === p.categoria), ...prods.filter((x) => x !== p && x.categoria !== p.categoria && x.problemas.some((y) => p.problemas.includes(y)))].slice(0, 4);
+  // Los siguientes de su categoría, dando la vuelta: así todas las fichas reciben enlaces
+  const misma = prods.filter((x) => x.categoria === p.categoria), pos = misma.indexOf(p);
+  const related = [...misma.slice(pos + 1), ...misma.slice(0, pos), ...prods.filter((x) => x !== p && x.categoria !== p.categoria && x.problemas.some((y) => p.problemas.includes(y)))].slice(0, 4);
   const inGuides = guias.filter((g) => g.productos.includes(p.numero));
   const body = `<div class="wrap">
   <p class="crumbs"><a href="${base}index.html">Inicio</a> / <a href="${base}categoria/${c.slug}.html">${esc(c.nombre)}</a> / ${esc(p.nombre)}</p>
@@ -312,7 +317,7 @@ ${related.length ? `<section class="band"><div class="wrap"><div class="band-hea
   const jsonld = { "@context": "https://schema.org", "@type": "Product", name: p.nombre, description: p.resumen, brand: { "@type": "Brand", name: p.marca }, category: c.nombre };
   if (p.imagen) jsonld.image = /^https?:/.test(p.imagen) ? p.imagen : `${cfg.dominio}/${p.imagen}`;
   const img = p.imagen && !/</.test(p.imagen) ? p.imagen : "";
-  add(`producto/${p.slug}.html`, layout({ title: p.nombre, fullTitle: p.tituloSeo || `${p.nombre}: opinión, ventajas y desventajas`, description: p.descripcionSeo || `${p.resumen} Lo mejor, lo que hay que tener en cuenta y para quién es.`, base, canonical: `producto/${p.slug}.html`, body, image: img, type: "article", jsonld: [jsonld, crumbsLd([["Inicio", ""], [c.nombre, `categoria/${c.slug}.html`], [p.nombre, `producto/${p.slug}.html`]]), ...faqLd(p)] }));
+  add(`producto/${p.slug}.html`, layout({ title: p.nombre, fullTitle: p.tituloSeo || tituloFicha(p.nombre), description: p.descripcionSeo || `${p.resumen} Lo mejor, lo que hay que tener en cuenta y para quién es.`, base, canonical: `producto/${p.slug}.html`, body, image: img, type: "article", jsonld: [jsonld, crumbsLd([["Inicio", ""], [c.nombre, `categoria/${c.slug}.html`], [p.nombre, `producto/${p.slug}.html`]]), ...faqLd(p)] }));
   for (const old of p.slugsAnteriores || []) {
     const to = `${p.slug}.html`;
     redirects.push([`producto/${old}.html`, `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>${esc(p.nombre)}</title><link rel="canonical" href="${cfg.dominio}/producto/${to}"><meta http-equiv="refresh" content="0; url=${to}"></head><body><a href="${to}">${esc(p.nombre)}</a></body></html>`]);
@@ -406,5 +411,11 @@ fs.writeFileSync(path.join(OUT, "google80391b9631e4f0aa.html"), "google-site-ver
 fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /herramienta.html\nDisallow: /preview.html\nSitemap: ${cfg.dominio}/sitemap.xml\n`);
 const today = new Date().toISOString().slice(0, 10);
 const urls = pages.map(([f]) => f).filter((f) => !["preview.html", "404.html", "herramienta.html"].includes(f));
-fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((f) => `  <url><loc>${cfg.dominio}/${f === "index.html" ? "" : f}</loc><lastmod>${today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+// Solo fechas reales: si todo cambia "hoy", Google deja de fiarse
+const lastmod = (f) => {
+  const p = prods.find((x) => f === `producto/${x.slug}.html`), g = guias.find((x) => f === x.ruta);
+  const d = p ? p.revisado || p.fecha : g ? g.actualizada || g.fecha : "";
+  return d ? `<lastmod>${d}</lastmod>` : "";
+};
+fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((f) => `  <url><loc>${cfg.dominio}/${f === "index.html" ? "" : f}</loc>${lastmod(f)}</url>`).join("\n")}\n</urlset>\n`);
 console.log(`Web generada en dist/ — ${pages.length} páginas, ${prods.length} productos.`);

@@ -621,18 +621,20 @@
     "problemas": [
       "espacio"
     ],
-    "resumen": "Organizador que gira para tener todas las especias a mano en poco espacio.",
-    "porQue": "Dejas de rebuscar el pimentón al fondo del armario. Giras y lo tienes, y ocupa la esquina de la encimera que no usabas.",
+    "resumen": "Soporte giratorio de acero inoxidable con 16 botes de cristal, para tener las especias a mano en la encimera.",
+    "porQue": "Dejas de rebuscar el pimentón al fondo del armario. Giras y lo tienes, y aprovecha una esquina de la encimera que no usabas.",
     "pros": [
-      "Todo a mano mientras cocinas",
-      "Aprovecha una esquina",
-      "Ordenado y bonito"
+      "16 botes de cristal incluidos",
+      "Gira 360°",
+      "Base antideslizante",
+      "Trae etiquetas para los frascos"
     ],
     "contras": [
-      "Los botes incluidos a veces son pequeños",
-      "Ocupa un hueco en la encimera"
+      "Ocupa un hueco fijo en la encimera",
+      "Los botes son pequeños: no cabe un paquete grande",
+      "Cerca de los fuegos, las especias se estropean antes"
     ],
-    "idealPara": "Cocinas con muchas especias sueltas.",
+    "idealPara": "Quien cocina a diario y usa muchas especias distintas.",
     "enlace": "https://link.amazon/B033BArWV",
     "imagen": "assets/img/especiero-giratorio-edihome.webp",
     "videos": {
@@ -644,7 +646,70 @@
     "slugsAnteriores": [
       "especiero-giratorio"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "noEsPara": "Encimeras muy justas o quien solo usa tres o cuatro especias.",
+    "tituloSeo": "Especiero giratorio edihome de 16 botes: qué trae y dónde ponerlo",
+    "descripcionSeo": "Especiero edihome con 16 botes de cristal y base giratoria: materiales, qué incluye, cómo rellenarlo, dónde colocarlo y qué medir antes de comprarlo.",
+    "datos": [
+      [
+        "Botes",
+        "16, de cristal"
+      ],
+      [
+        "Tapas",
+        "De rosca, de acero inoxidable, con dosificador"
+      ],
+      [
+        "Soporte",
+        "Acero inoxidable cepillado"
+      ],
+      [
+        "Giro",
+        "360°"
+      ],
+      [
+        "Base",
+        "Antideslizante"
+      ],
+      [
+        "Etiquetas",
+        "Incluidas"
+      ],
+      [
+        "Lavavajillas",
+        "Los botes de cristal, sí"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Dónde ponerlo",
+        "texto": "Lo cómodo es tenerlo junto a los fuegos, pero el calor, el vapor y la luz hacen que las especias pierdan aroma. Mejor a un lado, a medio metro o más de la placa y sin sol directo.\n\nAntes de comprar, mide el hueco: ancho, fondo y altura hasta los muebles de arriba. Compara con las medidas que aparecen en Amazon y deja unos centímetros para que gire y puedas sacar los botes de arriba."
+      },
+      {
+        "titulo": "Cómo llenarlo sin liarla",
+        "texto": "Lava los botes y déjalos secar del todo, porque con una gota de agua la especia se apelmaza. Usa un embudo pequeño o un papel doblado.\n\nPon delante las que usas a diario y apunta en la base de cada bote la fecha de caducidad del paquete. Como orientación, las especias molidas pierden fuerza al cabo de uno o dos años; enteras duran más."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Los botes vienen llenos?",
+        "a": "Cuenta con que vienen vacíos: las especias se compran aparte."
+      },
+      {
+        "q": "¿Los botes son de cristal o de plástico?",
+        "a": "De cristal, con tapa de rosca de acero inoxidable."
+      },
+      {
+        "q": "¿Se pueden lavar en el lavavajillas?",
+        "a": "Los botes de cristal, sí. Las tapas y las etiquetas, mejor a mano para que duren más."
+      },
+      {
+        "q": "¿Cabe un bote de especias del supermercado?",
+        "a": "No está pensado para eso: el hueco es para sus propios botes. Hay que pasar la especia."
+      }
+    ],
+    "fuente": "artículos de Directo al Paladar",
+    "revisado": "2026-12-16"
   },
   {
     "numero": 17,
@@ -827,18 +892,20 @@
       "ropa",
       "polvo"
     ],
-    "resumen": "Rodillo que recoge el pelo de perro o gato del sofá y la ropa, sin recambios adhesivos.",
-    "porQue": "Lo pasas adelante y atrás y el pelo se queda en el depósito. Se vacía y listo, sin comprar más rollos.",
+    "resumen": "Rodillo que recoge el pelo de perro o gato del sofá, la cama y la ropa sin hojas adhesivas ni pilas.",
+    "porQue": "Lo pasas adelante y atrás y el pelo acaba en un depósito. Se vacía y listo: no hay que comprar rollos adhesivos nunca más.",
     "pros": [
       "Sin recambios",
-      "Muy eficaz en sofás y camas",
-      "No necesita pilas"
+      "No necesita pilas ni enchufe",
+      "Cómodo en sofás, mantas y camas",
+      "Reutilizable"
     ],
     "contras": [
-      "Funciona peor en tejidos muy lisos",
-      "Hay que vaciarlo a menudo"
+      "Va peor en telas muy lisas y en huecos estrechos",
+      "Hay que vaciarlo a menudo si tu mascota suelta mucho pelo",
+      "En ropa puesta es incómodo: necesita una superficie firme"
     ],
-    "idealPara": "Casas con perros o gatos.",
+    "idealPara": "Casas con perros o gatos que se suben al sofá.",
     "enlace": "https://link.amazon/B01m8ntYj",
     "imagen": "assets/img/rodillo-quitapelos-reutilizable-ace2ace.webp",
     "videos": {
@@ -850,7 +917,96 @@
     "slugsAnteriores": [
       "quitapelos-de-mascotas-reutilizable"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "noEsPara": "Quitar bolitas de los jerséis, ni tejidos delicados o con hilos sueltos.",
+    "tituloSeo": "Rodillo quitapelos ACE2ACE: cómo se usa y en qué telas funciona",
+    "descripcionSeo": "Rodillo ACE2ACE para pelo de perro y gato: cómo usarlo bien, en qué telas funciona, cómo vaciarlo y en qué se diferencia de un quitapelusas eléctrico.",
+    "datos": [
+      [
+        "Tipo",
+        "Rodillo manual con depósito"
+      ],
+      [
+        "Cómo recoge el pelo",
+        "Por electricidad estática, al rodar"
+      ],
+      [
+        "Recambios",
+        "No necesita"
+      ],
+      [
+        "Pilas o batería",
+        "No"
+      ],
+      [
+        "Para",
+        "Sofás, alfombras, camas y ropa"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Cómo se usa (el truco está en el vaivén)",
+        "texto": "No se usa como un rodillo adhesivo, en una sola dirección. Apóyalo con algo de presión y haz pasadas cortas y rápidas, adelante y atrás. Es ese cambio de sentido lo que carga el rodillo y mete el pelo en el depósito.\n\nLa tela tiene que estar seca y tirante. En una manta suelta o en ropa, estírala sobre la cama o sujétala con la otra mano. Cuando notes que deja pelo, vacíalo: suele ser eso."
+      },
+      {
+        "titulo": "En qué telas funciona",
+        "texto": "Donde mejor va es en tapicerías con algo de textura, mantas, colchas y alfombras de pelo corto. En cuero, polipiel o tejidos muy lisos basta un paño húmedo. En alfombras de pelo largo, usa antes el aspirador.\n\nPruébalo primero en una zona escondida si la tela es delicada."
+      }
+    ],
+    "comparativa": {
+      "titulo": "¿Rodillo quitapelos o quitapelusas eléctrico?",
+      "columnas": [
+        "Rodillo ACE2ACE",
+        "Quitapelusas Philips"
+      ],
+      "filas": [
+        [
+          "Qué quita",
+          "Pelo de mascota",
+          "Bolitas del tejido"
+        ],
+        [
+          "Dónde",
+          "Sofá, cama, alfombra",
+          "Jerséis, mantas, tapicería"
+        ],
+        [
+          "Cómo",
+          "Rueda y recoge",
+          "Corta con cuchillas"
+        ],
+        [
+          "Corta la tela",
+          "No",
+          "Sí, muy superficialmente"
+        ]
+      ],
+      "nota": "No se sustituyen: si tienes perro y jerséis de lana, hacen trabajos distintos.",
+      "productos": [
+        22,
+        6
+      ]
+    },
+    "faq": [
+      {
+        "q": "¿Necesita recambios?",
+        "a": "No. Vacías el depósito y lo vuelves a usar."
+      },
+      {
+        "q": "¿Por qué no recoge el pelo?",
+        "a": "Lo más habitual es pasarlo en una sola dirección, con la tela floja o con el depósito lleno. Vacíalo y haz pasadas cortas adelante y atrás sobre la tela tirante."
+      },
+      {
+        "q": "¿Sirve para la ropa?",
+        "a": "Sí, mejor con la prenda extendida sobre la cama que puesta."
+      },
+      {
+        "q": "¿Se puede pasar por el perro o el gato?",
+        "a": "No. Es para telas; para el animal usa un cepillo."
+      }
+    ],
+    "fuente": "descripciones de la tienda y artículo de Compradicción",
+    "revisado": "2026-12-16"
   },
   {
     "numero": 23,
@@ -1024,18 +1180,20 @@
     "problemas": [
       "espacio"
     ],
-    "resumen": "Bolsas que se aplastan al sacar el aire y reducen edredones y ropa a una fracción.",
-    "porQue": "Un edredón nórdico pasa a ocupar lo que un libro grueso. Con la bomba eléctrica incluida lo tienes en un minuto, sin aspiradora.",
+    "resumen": "Pack de 8 bolsas en cuatro tamaños con bomba eléctrica, para reducir edredones, mantas y ropa de temporada.",
+    "porQue": "Un edredón nórdico ocupa medio armario durante seis meses sin que lo uses. Con estas bolsas le sacas el aire y lo guardas plano. La bomba eléctrica viene incluida, así que no hace falta aspiradora.",
     "pros": [
-      "Reducen mucho el volumen",
+      "Cuatro tamaños: dos bolsas de cada uno",
       "Bomba eléctrica incluida",
-      "Protegen de humedad y polillas"
+      "Reutilizables",
+      "Protegen del polvo y de las polillas"
     ],
     "contras": [
-      "Algunas pierden vacío con el tiempo",
-      "La ropa sale arrugada"
+      "Algunas bolsas cogen aire con los meses",
+      "La ropa sale arrugada",
+      "Pesan mucho si las llenas: reducen el volumen, no el peso"
     ],
-    "idealPara": "Ropa de temporada y ropa de cama.",
+    "idealPara": "Ropa de cama y ropa de temporada que no vas a tocar en meses.",
     "enlace": "https://link.amazon/B0dezAUXp",
     "imagen": "assets/img/bolsas-de-vacio-suoco-con-bomba-electrica.webp",
     "videos": {
@@ -1047,7 +1205,107 @@
     "slugsAnteriores": [
       "bolsas-de-vacio-para-ropa"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "noEsPara": "Cuero, pieles, abrigos de plumas que quieras conservar esponjosos durante años o prendas húmedas.",
+    "tituloSeo": "Bolsas de vacío SUOCO con bomba eléctrica: medidas y qué cabe",
+    "descripcionSeo": "Pack de 8 bolsas al vacío SUOCO: medidas de los 4 tamaños, qué cabe en cada una, cómo evitar que cojan aire y cuándo es mejor usar cajas bajo la cama.",
+    "datos": [
+      [
+        "Bolsas",
+        "8"
+      ],
+      [
+        "Jumbo",
+        "2 de 100 × 70 cm"
+      ],
+      [
+        "Grandes",
+        "2 de 80 × 60 cm"
+      ],
+      [
+        "Medianas",
+        "2 de 70 × 50 cm"
+      ],
+      [
+        "Pequeñas",
+        "2 de 60 × 40 cm"
+      ],
+      [
+        "Material",
+        "Plástico PA + PE"
+      ],
+      [
+        "Bomba",
+        "Eléctrica, incluida"
+      ],
+      [
+        "Reducción",
+        "Hasta un 80 %, según el vendedor"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Qué cabe en cada tamaño",
+        "texto": "De forma orientativa: en la jumbo, un edredón de cama grande; en la grande, una manta gruesa o un edredón de cama individual; en la mediana, varios jerséis; y en la pequeña, camisetas, ropa de bebé o una muda para la maleta.\n\nDeja libre la parte de arriba, junto al cierre. Si la llenas hasta el borde, no cerrará bien."
+      },
+      {
+        "titulo": "Por qué cogen aire y cómo evitarlo",
+        "texto": "Casi siempre es por el cierre. Pasa los dedos dos veces por toda la cremallera y comprueba que no haya pelusas, pelos ni un trozo de tela pillado. Después aprieta bien la tapa de la válvula.\n\nGuárdalas lejos de perchas, esquinas y cremalleras que puedan pincharlas. Míralas al día siguiente: si una se ha hinchado, repasa el cierre antes de guardarla para toda la temporada.\n\nLa ropa tiene que estar limpia y totalmente seca. Con humedad dentro puede salir moho."
+      }
+    ],
+    "comparativa": {
+      "titulo": "¿Bolsas de vacío o cajas bajo la cama?",
+      "columnas": [
+        "Bolsas SUOCO",
+        "Cajas Lifewit"
+      ],
+      "filas": [
+        [
+          "Para qué",
+          "Lo que no tocas en meses",
+          "Lo que sacas varias veces al año"
+        ],
+        [
+          "Volumen",
+          "Lo reducen mucho",
+          "No lo reducen"
+        ],
+        [
+          "Arrugas",
+          "Bastantes",
+          "Pocas, si doblas bien"
+        ],
+        [
+          "Sacar una prenda",
+          "Hay que repetir el vacío",
+          "Abres la cremallera"
+        ]
+      ],
+      "productos": [
+        25,
+        23
+      ]
+    },
+    "faq": [
+      {
+        "q": "¿Qué medidas tienen las bolsas SUOCO?",
+        "a": "En el pack de 8: dos de 100 × 70 cm, dos de 80 × 60 cm, dos de 70 × 50 cm y dos de 60 × 40 cm."
+      },
+      {
+        "q": "¿Hace falta aspiradora?",
+        "a": "No, este pack trae una bomba eléctrica. Comprueba en Amazon que eliges esa versión, porque la marca también vende packs con bomba manual."
+      },
+      {
+        "q": "¿Se puede guardar un nórdico de plumas?",
+        "a": "Para una temporada, sí, sin aplastarlo al máximo. Al sacarlo, sacúdelo y déjalo airear unas horas. Para años, mejor una funda de tela."
+      },
+      {
+        "q": "¿Sirven para viajar?",
+        "a": "Sí, las pequeñas. Pero la maleta pesará lo mismo y necesitarás la bomba para la vuelta."
+      }
+    ],
+    "fuente": "datos del vendedor recogidos en webs de ofertas",
+    "revisado": "2026-12-16"
   },
   {
     "numero": 26,
@@ -1274,18 +1532,19 @@
     "problemas": [
       "humedad"
     ],
-    "resumen": "Bote con pastillas que atrapan la humedad de armarios, baños y trasteros sin enchufe.",
-    "porQue": "Para sitios pequeños donde un deshumidificador no cabe: el armario, debajo del fregadero o el coche. Evita el olor a cerrado.",
+    "resumen": "Recipiente con recarga que absorbe la humedad del aire sin enchufe. El agua cae a un depósito que se vacía.",
+    "porQue": "Para sitios cerrados donde no quieres un aparato enchufado: un trastero, un armario grande o una casa que pasa meses vacía. No hace ruido y quita el olor a cerrado.",
     "pros": [
       "Sin enchufe ni ruido",
-      "Ideal en armarios",
-      "Recargas baratas"
+      "Sistema antivuelco y cierre de seguridad",
+      "Admite recargas de bolsa y de pastilla"
     ],
     "contras": [
-      "Hay que cambiar la pastilla",
-      "No vale para una habitación entera"
+      "Hay que vaciar el agua y cambiar la recarga",
+      "No arregla filtraciones ni manchas de moho",
+      "Se queda corto en una casa con mucha humedad"
     ],
-    "idealPara": "Armarios, trasteros y caravanas.",
+    "idealPara": "Trasteros, armarios, caravanas paradas y segundas residencias.",
     "enlace": "https://www.amazon.es/dp/B004OD0O64",
     "imagen": "assets/img/absorbe-humedad-humydry-premium-1000-g.webp",
     "videos": {
@@ -1297,7 +1556,108 @@
     "slugsAnteriores": [
       "absorbe-humedad-recargable"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "noEsPara": "Secar la ropa, quitar una mancha de moho o resolver una gotera.",
+    "tituloSeo": "Humydry Premium 1000 g: cuánto dura, recargas y dónde ponerlo",
+    "descripcionSeo": "Absorbehumedad Humydry Premium 1000 g: medidas, cuánto dura la recarga, cuáles le sirven, dónde colocarlo y cuándo necesitas un deshumidificador.",
+    "datos": [
+      [
+        "Carga",
+        "1000 g"
+      ],
+      [
+        "Espacio máximo",
+        "Hasta 80 m³, según el fabricante (unos 32 m² con techos de 2,5 m)"
+      ],
+      [
+        "Duración de la recarga",
+        "Entre 1 y 3 meses"
+      ],
+      [
+        "Recargas compatibles",
+        "Humydry de 450 g y Fresh-TAB de 500 g"
+      ],
+      [
+        "Medidas",
+        "17,5 × 28,2 × 15,3 cm"
+      ],
+      [
+        "Perfume",
+        "Neutro; hay recargas perfumadas"
+      ],
+      [
+        "Electricidad",
+        "No necesita"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Dónde ponerlo y cómo cuidarlo",
+        "texto": "Colócalo en el suelo o en un estante firme, con las puertas y ventanas cerradas: si entra aire de la calle, intentará secar la calle. Deja espacio alrededor para que circule el aire.\n\nEl líquido del depósito es agua con sales. Vacíalo con cuidado por el desagüe, aclara con agua y no dejes que toque metal, cuero o madera, porque mancha. Ponlo fuera del alcance de niños y mascotas."
+      },
+      {
+        "titulo": "Cuándo no es suficiente",
+        "texto": "Si la recarga se gasta en pocos días, si los cristales amanecen mojados en toda la casa o si ves moho en las esquinas, hay demasiada humedad para un absorbente. Ahí toca ventilar, buscar la causa y usar un deshumidificador eléctrico.\n\nPara saberlo sin adivinar, mide: un termohigrómetro te dice el porcentaje de humedad. Lo recomendable en casa es entre el 40 y el 60 %."
+      }
+    ],
+    "comparativa": {
+      "titulo": "¿Absorbehumedad o deshumidificador?",
+      "columnas": [
+        "Humydry 1000 g",
+        "Deshumidificador Cecotec"
+      ],
+      "filas": [
+        [
+          "Para qué",
+          "Espacios cerrados y poco usados",
+          "Habitaciones donde vives"
+        ],
+        [
+          "Electricidad",
+          "No",
+          "Sí"
+        ],
+        [
+          "Ruido",
+          "Ninguno",
+          "Se oye"
+        ],
+        [
+          "Gasto",
+          "Recargas cada 1-3 meses",
+          "Luz"
+        ],
+        [
+          "Ayuda a secar ropa",
+          "No",
+          "Sí"
+        ]
+      ],
+      "productos": [
+        29,
+        10
+      ]
+    },
+    "faq": [
+      {
+        "q": "¿Cuánto dura la recarga de Humydry?",
+        "a": "Entre 1 y 3 meses, según el fabricante. Con mucha humedad se acerca a un mes."
+      },
+      {
+        "q": "¿Qué recargas le valen?",
+        "a": "Las universales de Humydry de 450 g y las pastillas Fresh-TAB de 500 g, neutras o perfumadas."
+      },
+      {
+        "q": "¿Cómo sé que hay que cambiarla?",
+        "a": "Cuando el producto se ha deshecho y el depósito ya no recoge más agua."
+      },
+      {
+        "q": "¿Quita el moho?",
+        "a": "No. Ayuda a que no aparezca, pero el moho que ya hay se tiene que limpiar y hay que resolver la causa."
+      }
+    ],
+    "fuente": "ficha técnica de Humydry",
+    "revisado": "2026-12-16"
   },
   {
     "numero": 30,
@@ -1448,19 +1808,20 @@
       "coche",
       "seguridad"
     ],
-    "resumen": "Alcoholímetro de bolsillo barato, el más vendido en Amazon, con pantalla digital y carga por USB-C.",
-    "porQue": "Por unos 20 euros sales de dudas antes de coger el coche. Es el más vendido de su categoría en Amazon: da el resultado en pocos segundos en la pantalla, se carga con USB-C y trae boquillas reutilizables.",
+    "resumen": "Alcoholímetro de bolsillo con pantalla digital, 10 boquillas lavables y carga por USB-C. Da una medida orientativa.",
+    "porQue": "Sirve para ver que el alcohol tarda en bajar mucho más de lo que parece, por ejemplo a la mañana siguiente de una cena. Es pequeño, se carga con USB-C y trae boquillas para varias personas. Lo que no hace es darte permiso para conducir.",
     "pros": [
-      "Muy económico, unos 20 €",
-      "El más vendido de su categoría",
-      "Recargable por USB-C",
-      "10 boquillas reutilizables"
+      "Recargable por USB-C, sin pilas",
+      "10 boquillas lavables y reutilizables",
+      "Incluye funda para la guantera",
+      "Resultado tras soplar unos 5 segundos"
     ],
     "contras": [
       "Orientativo: no sustituye a un control oficial",
-      "Espera unos 15-20 minutos después de beber o comer para medir"
+      "Hay que esperar al menos 15 minutos después de beber o comer",
+      "No hemos encontrado datos publicados de su margen de error"
     ],
-    "idealPara": "Quien conduce después de una comida o una cena y quiere salir de dudas antes de coger el coche.",
+    "idealPara": "Quien quiere hacerse una idea de cuánto tarda en eliminar el alcohol.",
     "enlace": "https://www.amazon.es/dp/B0GSMZN54V",
     "imagen": "assets/img/alcoholimetro-digital-camthom.webp",
     "videos": {
@@ -1472,7 +1833,62 @@
     "slugsAnteriores": [
       "alcoholimetro-camthom"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "noEsPara": "Decidir si puedes conducir después de beber. Si has bebido, no conduzcas, marque lo que marque.",
+    "tituloSeo": "Alcoholímetro Camthom: cómo se usa y cuánto te puedes fiar",
+    "descripcionSeo": "Alcoholímetro digital Camthom con USB-C y 10 boquillas: qué incluye, cómo soplar bien, límites de alcohol en España y por qué el resultado es orientativo.",
+    "datos": [
+      [
+        "Carga",
+        "USB-C, sin pilas"
+      ],
+      [
+        "Boquillas",
+        "10, lavables y reutilizables"
+      ],
+      [
+        "Incluye",
+        "Cable USB-C, funda y manual"
+      ],
+      [
+        "Tiempo de soplado",
+        "Unos 5 segundos"
+      ],
+      [
+        "Validez legal",
+        "Ninguna: es solo orientativo"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Cómo usarlo para que no se equivoque",
+        "texto": "Espera al menos 15 minutos desde el último trago, la comida, el chicle o el enjuague bucal. Si queda alcohol en la boca, marcará mucho más de lo real.\n\nSopla de forma continua hasta que avise, sin cortar el aire. Repite a los pocos minutos: si las dos medidas son muy distintas, no te fíes de ninguna. Usa una boquilla por persona y lávala después."
+      },
+      {
+        "titulo": "Límites de alcohol al volante en España",
+        "texto": "El límite general es de 0,25 mg por litro de aire espirado, que equivale a 0,5 g por litro de sangre. Para conductores noveles (los dos primeros años) y profesionales es de 0,15 mg por litro de aire. Los menores de edad no pueden dar nada.\n\nFíjate en la unidad de la pantalla: un 0,25 en aire y un 0,25 en sangre no son lo mismo. El de sangre es la mitad de alcohol.\n\nDar menos del límite no significa estar bien: los reflejos empeoran antes de llegar a él. Lo único seguro es 0,0."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Es fiable el alcoholímetro Camthom?",
+        "a": "Como orientación. No hemos encontrado publicado su margen de error y no tiene validez legal, así que no lo uses para decidir si conduces."
+      },
+      {
+        "q": "¿Cuánto hay que esperar para soplar?",
+        "a": "Al menos 15 minutos desde la última bebida o comida. Antes, el alcohol que queda en la boca falsea el resultado."
+      },
+      {
+        "q": "¿Sirve para discutir una multa?",
+        "a": "No. Solo valen las pruebas hechas con los aparatos oficiales de los agentes y el análisis de sangre."
+      },
+      {
+        "q": "¿Lleva pilas?",
+        "a": "No, tiene batería y se recarga con un cable USB-C que viene incluido."
+      }
+    ],
+    "fuente": "guía de compra de Motorpasión; límites de alcohol, RACE",
+    "revisado": "2026-12-16"
   },
   {
     "numero": 35,
