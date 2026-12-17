@@ -14,6 +14,17 @@
         "q": "¿Freidora de aire de qué tamaño?",
         "a": "Para una o dos personas, de 3 a 4 litros. Para familias, de 5 litros o más."
       }
+    ],
+    "descripcion": "Freidoras de aire, sartenes, básculas, hervidores y más aparatos de cocina: para qué sirve cada uno, sus pegas y cuál elegir según tu casa.",
+    "secciones": [
+      {
+        "titulo": "Cómo elegir sin llenar el armario",
+        "texto": "Antes de comprar, piensa dónde va a vivir el aparato. Si no tiene sitio en la encimera o en un armario cómodo, lo dejarás de usar. Mide el hueco y mira las medidas en la ficha de Amazon.\n\nDespués, fíjate en la limpieza. Las piezas que van al lavavajillas marcan la diferencia entre usarlo cada semana o una vez al mes."
+      },
+      {
+        "titulo": "La potencia",
+        "texto": "Hervidores, tostadoras y freidoras gastan bastante mientras funcionan, pero están encendidos poco tiempo. Evita enchufar dos a la vez en la misma regleta. Puedes ver cuánto supone cada uno en nuestra calculadora de consumo."
+      }
     ]
   },
   {
@@ -30,6 +41,17 @@
       {
         "q": "¿Cómo limpiar cristales sin dejar marcas?",
         "a": "Con un limpiacristales eléctrico que aspira el agua, o con paños de microfibra limpios y sin suavizante."
+      }
+    ],
+    "descripcion": "Robots aspiradores, limpiacristales, vaporetas y mopas comparados por lo que hacen bien y lo que no, para limpiar la casa en menos tiempo.",
+    "secciones": [
+      {
+        "titulo": "Qué comprar primero",
+        "texto": "Empieza por lo que más te cuesta. Si es el suelo, un robot o una escoba sin cable. Si son los cristales, un limpiacristales que aspire el agua. Si es la grasa de la cocina o las juntas, vapor o un cepillo eléctrico."
+      },
+      {
+        "titulo": "Con mascotas",
+        "texto": "El pelo atasca los cepillos. Busca aparatos con rodillo fácil de sacar y cuenta con limpiarlo cada semana. Para el sofá y la ropa, un quitapelos de mano suele ser más rápido que el aspirador."
       }
     ]
   },
@@ -48,6 +70,17 @@
         "q": "¿Para qué sirve un purificador de aire?",
         "a": "Filtra polvo, polen, pelo de mascota y olores. Es útil sobre todo si hay alergias en casa."
       }
+    ],
+    "descripcion": "Deshumidificadores, purificadores, medidores y calefacción: qué resuelve cada uno y cómo saber cuál necesitas antes de comprar.",
+    "secciones": [
+      {
+        "titulo": "Deshumidificador, purificador o humidificador",
+        "texto": "El deshumidificador quita agua del aire: es para casas con moho o condensación. El purificador filtra polvo, polen y pelo, pero no baja la humedad. El humidificador hace lo contrario que el primero: añade agua cuando el aire está muy seco.\n\nSi dudas, mide antes. Entre el 40 y el 60 % de humedad se está bien. Por encima del 60 % sobra agua y por debajo del 30 % falta."
+      },
+      {
+        "titulo": "Calentar una habitación",
+        "texto": "Un calefactor calienta rápido un baño o un despacho, pero gasta mucho si lo tienes horas. Para estar quieto en el sofá o en la cama, una manta eléctrica consume una pequeña parte."
+      }
     ]
   },
   {
@@ -60,6 +93,17 @@
       {
         "q": "¿Cómo ordenar una casa pequeña?",
         "a": "Aprovecha debajo de la cama, usa perchas finas, guarda la ropa de temporada en bolsas de vacío y usa botes apilables en la despensa."
+      },
+      {
+        "q": "¿Las bolsas de vacío estropean la ropa?",
+        "a": "La ropa de algodón y las mantas aguantan bien unos meses. No guardes así plumíferos, cuero ni lana gruesa durante mucho tiempo, porque pueden perder la forma."
+      }
+    ],
+    "descripcion": "Organizadores, perchas, bolsas de vacío y cajas para ganar espacio en armarios, cocina y trastero, con lo que debes medir antes.",
+    "secciones": [
+      {
+        "titulo": "Vacía antes de comprar",
+        "texto": "Saca todo, aparta lo que no usas desde hace un año y mide el hueco que queda. Es la forma de no comprar cajas que luego no caben.\n\nMide ancho, fondo y alto por dentro, y descuenta las bisagras y las guías de los cajones."
       }
     ]
   },
@@ -73,6 +117,25 @@
       {
         "q": "¿Cuál es el dispositivo inteligente más útil para empezar?",
         "a": "Un enchufe inteligente: es barato, se instala en segundos y permite apagar aparatos a distancia o con horario."
+      },
+      {
+        "q": "¿Necesito un altavoz con Alexa para usarlos?",
+        "a": "No. Todos se controlan desde la app del móvil. El altavoz solo añade el control por voz."
+      },
+      {
+        "q": "¿Siguen funcionando si se va internet?",
+        "a": "Los horarios suelen guardarse en el propio aparato. Lo que pierdes es la voz y el control desde fuera de casa."
+      }
+    ],
+    "descripcion": "Enchufes, bombillas, cámaras y cabezales de radiador que controlas con el móvil: qué necesita hub, qué funciona con Alexa y qué ahorra de verdad.",
+    "secciones": [
+      {
+        "titulo": "Comprueba tu wifi",
+        "texto": "Casi todos estos aparatos usan la red de 2,4 GHz, no la de 5. La mayoría de los routers tienen las dos. Si al configurarlos no aparecen, conecta antes el móvil a la de 2,4."
+      },
+      {
+        "titulo": "¿Se ahorra de verdad?",
+        "texto": "Con la calefacción es donde más se puede notar, porque es lo que más gasta. Con las luces LED y los aparatos en espera el ahorro es pequeño: cómpralos por comodidad.\n\nTen en cuenta que cada aparato conectado gasta un poco en espera, entre medio vatio y un par de vatios."
       }
     ]
   },
@@ -86,6 +149,21 @@
       {
         "q": "¿Qué no puede faltar en casa?",
         "a": "Detector de humo, detector de monóxido si hay caldera o estufa de gas, un extintor pequeño en la cocina y un botiquín."
+      },
+      {
+        "q": "¿Cuánto duran los detectores?",
+        "a": "Entre 5 y 10 años, según el modelo. La fecha viene en la etiqueta del aparato. Pasado ese tiempo hay que cambiarlo aunque pite al probarlo."
+      }
+    ],
+    "descripcion": "Detectores de humo y monóxido, mantas ignífugas, botiquines y tensiómetros: qué conviene tener en casa, dónde ponerlo y cada cuánto revisarlo.",
+    "secciones": [
+      {
+        "titulo": "Dónde poner los detectores",
+        "texto": "El de humo, en el techo del pasillo que da a los dormitorios, lejos de la cocina y el baño para evitar falsas alarmas. El de monóxido, en la habitación donde esté la caldera o la estufa, como indique su manual.\n\nPulsa el botón de prueba una vez al mes y apunta la fecha de caducidad: los sensores no duran siempre."
+      },
+      {
+        "titulo": "Aparatos de salud",
+        "texto": "Un tensiómetro o un pulsioxímetro ayudan a llevar un control en casa, pero no diagnostican. Si un valor te preocupa o te encuentras mal, consulta con un profesional. En una urgencia, llama al 112."
       }
     ]
   },
@@ -103,6 +181,13 @@
       {
         "q": "¿Cada cuánto hay que revisar la presión de las ruedas?",
         "a": "Una vez al mes y antes de cada viaje largo, con las ruedas en frío. La presión correcta suele venir en una pegatina en el marco de la puerta del conductor."
+      }
+    ],
+    "descripcion": "Luz V16 conectada, compresores, arrancadores y accesorios para el coche: qué es obligatorio en España y qué merece la pena llevar.",
+    "secciones": [
+      {
+        "titulo": "Lo que conviene llevar siempre",
+        "texto": "La luz V16 conectada y el chaleco, dentro del habitáculo y no en el maletero: tienes que poder ponértelos sin salir del coche.\n\nUn compresor y un arrancador te sacan de los dos apuros más comunes, una rueda baja y una batería descargada. Cárgalos cada tres meses, porque pierden batería aunque no los uses."
       }
     ]
   }

@@ -220,8 +220,9 @@
       "Quita la condensación de las ventanas"
     ],
     "contras": [
-      "Hay que cargar la batería",
-      "En ventanas muy pequeñas cuesta más maniobrar"
+      "El depósito es de 100 ml: en una casa grande lo vaciarás varias veces",
+      "En cristales con cuarterones necesitas la boquilla estrecha",
+      "No frota: la suciedad pegada se quita antes con la mopa"
     ],
     "idealPara": "Casas con muchas ventanas o mamparas de ducha.",
     "enlace": "https://link.amazon/B08jLQEub",
@@ -235,7 +236,62 @@
     "slugsAnteriores": [
       "limpiacristales-karcher-wv"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "Kärcher WV 2 Black Edition: autonomía, medidas y para qué sirve",
+    "descripcionSeo": "Limpiacristales Kärcher WV 2 Black Edition: 35 minutos de batería, depósito de 100 ml y boquilla de 28 cm. Qué hace bien, qué no y cómo evitar marcas.",
+    "noEsPara": "Quien solo tiene dos o tres ventanas pequeñas: una rasqueta de mano cuesta menos y basta.",
+    "datos": [
+      [
+        "Autonomía",
+        "35 minutos"
+      ],
+      [
+        "Superficie por carga",
+        "Unos 105 m², unas 35 ventanas, según el fabricante"
+      ],
+      [
+        "Depósito de agua sucia",
+        "100 ml"
+      ],
+      [
+        "Ancho de la boquilla",
+        "28 cm"
+      ],
+      [
+        "Peso con batería",
+        "0,6 kg"
+      ],
+      [
+        "Batería",
+        "Ion de litio"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Cómo se usa para que no queden marcas",
+        "texto": "Primero se moja el cristal y se frota con la mopa. Después se pasa el aspirador de arriba abajo, en franjas que se pisen un poco. El agua sucia se queda en el depósito y no cae al suelo.\n\nEvita hacerlo con el sol dando en el cristal: el producto se seca antes de aspirarlo y deja cercos. Pasa un paño seco por el labio de goma cada cierto tiempo, porque una goma sucia es la causa más común de las rayas."
+      },
+      {
+        "titulo": "También sirve para la condensación",
+        "texto": "En invierno, el agua que amanece en las ventanas acaba en el marco y ahí sale el moho. Aspirarla por la mañana lleva un momento y no hace falta ponerle producto.\n\nEso quita el agua, no la causa. Si te pasa a diario, mide la humedad de la habitación y ventila más."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto dura la batería del Kärcher WV 2 Black Edition?",
+        "a": "El fabricante da 35 minutos por carga, suficiente para unos 105 m² de cristal."
+      },
+      {
+        "q": "¿Sirve para la mampara de la ducha?",
+        "a": "Sí, y para azulejos y espejos. En la mampara evita que se sequen las gotas, que es lo que deja cal."
+      },
+      {
+        "q": "¿Necesita un producto especial?",
+        "a": "No. Funciona con agua y un poco de limpiacristales. Usa poca cantidad: si hace mucha espuma, deja marcas."
+      }
+    ],
+    "fuente": "Ficha técnica de Kärcher (referencia 1.633-426.0)",
+    "revisado": "2026-12-17"
   },
   {
     "numero": 8,
@@ -312,22 +368,21 @@
     "marca": "Cecotec",
     "categoria": "aire",
     "problemas": [
-      "humedad",
-      "alergias",
-      "frio"
+      "humedad"
     ],
-    "resumen": "Reduce la humedad del ambiente para evitar moho, malos olores y ropa que no seca.",
-    "porQue": "En pisos bajos o zonas de costa, la humedad acaba en manchas negras en las esquinas. Un deshumidificador recoge litros de agua del aire y además ayuda a secar la ropa tendida dentro de casa.",
+    "resumen": "Deshumidificador pequeño y silencioso para habitaciones de hasta 20 m² con humedad leve. Recoge unos 300 ml al día.",
+    "porQue": "Para un baño, un vestidor o un dormitorio algo húmedo cumple sin ruido y gasta muy poco: 23 W. Pero recoge unos 300 ml al día. Si tienes manchas de moho, un sótano o quieres secar la colada, necesitas uno de compresor, que recoge varios litros.",
     "pros": [
-      "Adiós a manchas de moho y olor a cerrado",
-      "Ayuda a secar la ropa en invierno",
-      "Muchos tienen higrostato automático"
+      "Gasta muy poco: 23 W",
+      "Silencioso, sin compresor",
+      "Pequeño y fácil de mover"
     ],
     "contras": [
-      "Hay que vaciar el depósito",
-      "Elige la capacidad según los metros de la habitación"
+      "Unos 300 ml al día: se queda corto con humedad seria",
+      "Rinde menos si la habitación está fría",
+      "No sirve para secar la ropa tendida"
     ],
-    "idealPara": "Pisos húmedos, sótanos y casas cerca del mar.",
+    "idealPara": "Baños, vestidores y dormitorios pequeños con humedad leve.",
     "enlace": "https://link.amazon/B02OsJXQ2",
     "imagen": "assets/img/deshumidificador-cecotec-bigdry-2000.webp",
     "videos": {
@@ -339,7 +394,105 @@
     "slugsAnteriores": [
       "deshumidificador-electrico"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "Cecotec BigDry 2000: cuánta agua recoge y para qué habitación",
+    "descripcionSeo": "Deshumidificador Cecotec BigDry 2000: unos 300 ml al día, 23 W y hasta 20 m². Cuándo es suficiente y cuándo necesitas uno de compresor.",
+    "noEsPara": "Sótanos, casas con manchas de moho, salones grandes o secar la colada.",
+    "datos": [
+      [
+        "Tipo",
+        "Peltier, sin compresor"
+      ],
+      [
+        "Agua que recoge",
+        "Unos 300 ml al día"
+      ],
+      [
+        "Superficie recomendada",
+        "Hasta 20 m²"
+      ],
+      [
+        "Potencia",
+        "23 W"
+      ],
+      [
+        "Depósito",
+        "0,6 o 0,7 litros, según la versión"
+      ],
+      [
+        "Versiones",
+        "Essential (blanco) y Light Black (negro)"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "¿Es suficiente para mi casa?",
+        "texto": "Mide antes la humedad con un termohigrómetro. Si está entre el 60 y el 65 % en una habitación pequeña, un aparato como este puede ayudar a bajarla poco a poco.\n\nSi pasa del 70 %, si hay manchas en la pared o si la habitación es grande, no te va a bastar. En ese caso busca uno de compresor de 10 litros al día o más y, si el agua entra por la pared o el suelo, arregla primero la causa."
+      },
+      {
+        "titulo": "Cuánto gasta",
+        "texto": "Con 23 W, tenerlo encendido todo el día son unos 0,55 kWh. Son unos 17 kWh si funciona sin parar un mes entero. Multiplica por el precio del kWh de tu factura y tendrás el coste."
+      },
+      {
+        "titulo": "Cómo sacarle partido",
+        "texto": "Cierra la puerta y las ventanas mientras funciona: si entra aire húmedo de fuera, no acaba nunca. Déjalo separado de la pared y vacía el depósito cada dos días.\n\nEstos aparatos trabajan peor con frío. En un garaje o un trastero en invierno recogerá bastante menos de lo que dice la ficha."
+      }
+    ],
+    "comparativa": {
+      "titulo": "Deshumidificador Peltier o de compresor",
+      "columnas": [
+        "Peltier, como el BigDry 2000",
+        "De compresor"
+      ],
+      "filas": [
+        [
+          "Agua al día",
+          "Unos 300 ml",
+          "De 10 litros en adelante, según modelo"
+        ],
+        [
+          "Consumo",
+          "23 W",
+          "Suele pasar de 150 W"
+        ],
+        [
+          "Ruido",
+          "Bajo",
+          "Parecido al de una nevera o más"
+        ],
+        [
+          "Tamaño",
+          "Cabe en una estantería",
+          "Como una maleta pequeña, con ruedas"
+        ],
+        [
+          "Para qué",
+          "Humedad leve en un cuarto pequeño",
+          "Moho, sótanos y ropa tendida"
+        ]
+      ],
+      "nota": "Los datos del de compresor son orientativos: cada modelo tiene los suyos.",
+      "productos": [
+        28,
+        29
+      ]
+    },
+    "faq": [
+      {
+        "q": "¿Cuántos litros recoge el Cecotec BigDry 2000?",
+        "a": "Unos 300 ml al día, menos de un tercio de litro. El 2000 del nombre no son mililitros."
+      },
+      {
+        "q": "¿Sirve para secar la ropa?",
+        "a": "No. Una colada suelta más de un litro de agua y este aparato recoge unos 300 ml al día."
+      },
+      {
+        "q": "¿Quita el moho?",
+        "a": "No lo elimina. Bajar la humedad ayuda a que no vuelva, pero las manchas hay que limpiarlas y, si la humedad es alta, hace falta un aparato más potente."
+      }
+    ],
+    "fuente": "Fichas de El Corte Inglés y PcComponentes",
+    "revisado": "2026-12-17"
   },
   {
     "numero": 11,
@@ -1339,7 +1492,82 @@
     "slugsAnteriores": [
       "bombillas-inteligentes-wifi"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "Tapo L530E: consumo, colores y compatibilidad de la bombilla",
+    "descripcionSeo": "Bombilla inteligente Tapo L530E: E27, 806 lúmenes, 8,7 W, 2.500 a 6.500 K y colores. Consumo en espera, si necesita hub y qué pasa con el interruptor.",
+    "noEsPara": "Lámparas que se encienden siempre desde un interruptor de pared y casas con wifi solo de 5 GHz.",
+    "datos": [
+      [
+        "Rosca",
+        "E27, la gruesa"
+      ],
+      [
+        "Luz",
+        "806 lúmenes, como una bombilla antigua de 60 W"
+      ],
+      [
+        "Consumo encendida",
+        "8,7 W"
+      ],
+      [
+        "Consumo en espera",
+        "0,4 W"
+      ],
+      [
+        "Tono de blanco",
+        "De 2.500 a 6.500 K, de cálido a frío"
+      ],
+      [
+        "Colores",
+        "Sí, desde la app"
+      ],
+      [
+        "Regulable",
+        "Sí, solo desde la app o con la voz"
+      ],
+      [
+        "Wifi",
+        "2,4 GHz, sin hub"
+      ],
+      [
+        "Compatible con",
+        "Alexa y Google Home"
+      ],
+      [
+        "Medidas",
+        "115 × 60 mm"
+      ],
+      [
+        "Clase energética",
+        "F"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Cuánto gasta",
+        "texto": "Encendida cuatro horas al día consume unos 12,7 kWh al año. El wifi en espera añade unos 3 kWh más. Una bombilla antigua de 60 W con el mismo uso gastaría casi 88 kWh."
+      },
+      {
+        "titulo": "El problema del interruptor",
+        "texto": "Si apagas la luz en la pared, la bombilla se queda sin corriente y no responde ni a la app ni a la voz. Es lo que más sorprende al principio.\n\nFunciona bien en lámparas de mesa o de pie que se dejan siempre conectadas. Para la luz del techo, plantéate un interruptor inteligente. Tampoco la pongas en un regulador de pared: se regula desde la app."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿La Tapo L530E necesita un hub?",
+        "a": "No. Se conecta directamente al wifi de 2,4 GHz de casa."
+      },
+      {
+        "q": "¿Funciona sin internet?",
+        "a": "Sigue siendo una bombilla: se enciende con el interruptor. Sin conexión pierdes el control por voz y desde fuera de casa."
+      },
+      {
+        "q": "¿La hay con rosca fina E14?",
+        "a": "La L530E es E27. Si tu lámpara lleva rosca fina, necesitas otro modelo."
+      }
+    ],
+    "fuente": "Web oficial de TP-Link España",
+    "revisado": "2026-12-17"
   },
   {
     "numero": 27,
@@ -1907,8 +2135,9 @@
       "Audio en los dos sentidos"
     ],
     "contras": [
-      "Para grabar continuo necesitas tarjeta microSD o suscripción",
-      "Necesita wifi de 2,4 GHz en muchos modelos"
+      "Graba a 1080p y 15 imágenes por segundo: suficiente para ver, no para detalles",
+      "Solo para interior y con cable: no lleva batería",
+      "Solo wifi de 2,4 GHz"
     ],
     "idealPara": "Vigilar la casa, mascotas o la habitación del bebé.",
     "enlace": "https://www.amazon.es/dp/B07XLML2YS",
@@ -1922,7 +2151,86 @@
     "slugsAnteriores": [
       "camara-wifi-interior"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "Tapo C200: resolución, grabación y si necesita suscripción",
+    "descripcionSeo": "Cámara Tapo C200: 1080p, gira 360º, visión nocturna de 9 m y microSD de hasta 512 GB. Qué puedes hacer gratis y qué necesita suscripción.",
+    "noEsPara": "Exteriores, sitios sin enchufe cerca o quien necesita leer caras o matrículas a distancia.",
+    "datos": [
+      [
+        "Resolución",
+        "1080p a 15 imágenes por segundo"
+      ],
+      [
+        "Giro",
+        "360º en horizontal y 110º en vertical"
+      ],
+      [
+        "Visión nocturna",
+        "Hasta 9 metros"
+      ],
+      [
+        "Grabación local",
+        "Tarjeta microSD de hasta 512 GB, no incluida"
+      ],
+      [
+        "Grabación en la nube",
+        "Tapo Care, con suscripción"
+      ],
+      [
+        "Detección",
+        "Movimiento, personas y llanto de bebé"
+      ],
+      [
+        "Audio",
+        "En los dos sentidos"
+      ],
+      [
+        "Sirena",
+        "Sí"
+      ],
+      [
+        "Wifi",
+        "2,4 GHz"
+      ],
+      [
+        "Consumo",
+        "2 W de media y 4,5 W como máximo"
+      ],
+      [
+        "Cable",
+        "3 metros"
+      ],
+      [
+        "Uso",
+        "Interior, de 0 a 40 °C"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "¿Hay que pagar una suscripción?",
+        "texto": "No para lo básico. Puedes ver la imagen en directo, recibir avisos y grabar en una tarjeta microSD sin pagar cada mes.\n\nLa suscripción Tapo Care añade el almacenamiento en la nube y avisos con foto o vídeo. La ventaja de la nube es que, si se llevan la cámara, la grabación no se pierde."
+      },
+      {
+        "titulo": "Antes de ponerla",
+        "texto": "Cambia la contraseña que uses por una que no tengas en otro sitio y activa la verificación en dos pasos. Es la cámara de tu casa: merece el cuidado.\n\nSi entra alguien a trabajar, tiene que saber que hay una cámara. Y no puede enfocar la calle ni las zonas comunes del edificio."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿La Tapo C200 graba las 24 horas?",
+        "a": "Sí, si le pones una tarjeta microSD. Cuando se llena, va borrando lo más antiguo."
+      },
+      {
+        "q": "¿Se puede poner en la terraza?",
+        "a": "No. Es de interior y no está protegida contra la lluvia."
+      },
+      {
+        "q": "¿Funciona con wifi de 5 GHz?",
+        "a": "No. Necesita la red de 2,4 GHz, que casi todos los routers tienen además de la de 5."
+      }
+    ],
+    "fuente": "Web oficial de TP-Link España",
+    "revisado": "2026-12-17"
   },
   {
     "numero": 36,
@@ -1956,7 +2264,62 @@
     "slugsAnteriores": [
       "cabezal-termostatico-inteligente"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "Kasa KE100: compatibilidad, hub y cómo se instala",
+    "descripcionSeo": "Cabezal termostático TP-Link Kasa KE100: usa 2 pilas AA, necesita hub y trae adaptadores RA, RAV y RAVL. Comprueba si vale para tu radiador.",
+    "noEsPara": "Radiadores eléctricos, aire acondicionado, suelo radiante o radiadores con llave sin cabezal termostático.",
+    "datos": [
+      [
+        "Hub",
+        "Necesario. Viene en el kit"
+      ],
+      [
+        "Alimentación",
+        "2 pilas AA"
+      ],
+      [
+        "Adaptadores incluidos",
+        "RA, RAV y RAVL (válvulas Danfoss)"
+      ],
+      [
+        "Conexión",
+        "Por radio a 868 MHz con el hub, no por wifi"
+      ],
+      [
+        "Medidas",
+        "56,5 mm de diámetro × 84 mm"
+      ],
+      [
+        "Uso",
+        "Interior, de 0 a 40 °C"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "¿Vale para mi radiador?",
+        "texto": "Mira la llave de la entrada del agua. Si tiene una rueda con números del 1 al 5, es termostática y lo normal es que puedas cambiarla. Si es una llave simple de abrir y cerrar, primero hay que sustituir la válvula, y eso ya es trabajo de fontanero.\n\nDesenrosca la rueda vieja y fíjate en la rosca. Si no encaja directamente, prueba con los adaptadores que trae la caja."
+      },
+      {
+        "titulo": "Cuánto se puede ahorrar",
+        "texto": "Depende de tu casa. El ahorro sale de no calentar habitaciones vacías y de bajar la temperatura por la noche. Si ya cierras los radiadores que no usas, notarás menos la diferencia.\n\nSi tienes un termostato en el salón, deja abierto el radiador de esa habitación. Si lo cierras, el termostato nunca llegará a la temperatura y la caldera no parará."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿El KE100 funciona sin hub?",
+        "a": "No. Necesita un hub compatible de TP-Link para conectarse a la app. El kit ya incluye uno."
+      },
+      {
+        "q": "¿Necesito un hub por radiador?",
+        "a": "No. Con uno puedes controlar varios cabezales."
+      },
+      {
+        "q": "¿Hay que vaciar el radiador para ponerlo?",
+        "a": "No, si ya tienes una válvula termostática. Solo se cambia la rueda, sin tocar el agua."
+      }
+    ],
+    "fuente": "Web oficial de TP-Link España",
+    "revisado": "2026-12-17"
   },
   {
     "numero": 37,
@@ -1975,8 +2338,9 @@
       "Compatible con Alexa y Google"
     ],
     "contras": [
-      "Ocupa más que un enchufe suelto",
-      "Revisa la potencia máxima antes de conectar estufas"
+      "Los puertos USB están siempre encendidos: no se apagan desde el móvil",
+      "Son tres enchufes, no más",
+      "2.300 W en total: no conectes una estufa junto a otros aparatos"
     ],
     "idealPara": "El mueble de la tele o la mesa del ordenador.",
     "enlace": "https://www.amazon.es/dp/B0BGSHS9FN",
@@ -1990,7 +2354,70 @@
     "slugsAnteriores": [
       "regleta-inteligente-wifi"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "Tapo P300: potencia, USB y qué enchufes se controlan",
+    "descripcionSeo": "Regleta inteligente Tapo P300: 3 enchufes con control individual, 2.300 W en total, USB siempre encendidos y cable de 1,5 m. Qué puedes conectar y qué no.",
+    "noEsPara": "Estufas, hornos o varios aparatos de mucha potencia a la vez.",
+    "datos": [
+      [
+        "Enchufes inteligentes",
+        "3, cada uno por separado"
+      ],
+      [
+        "Potencia máxima",
+        "2.300 W y 10 A, sumando todo"
+      ],
+      [
+        "Puertos USB",
+        "Siempre encendidos, con carga rápida en uno"
+      ],
+      [
+        "Cable",
+        "1,5 metros"
+      ],
+      [
+        "Medidas",
+        "26,8 × 5,5 × 4 cm"
+      ],
+      [
+        "Wifi",
+        "2,4 GHz, sin hub"
+      ],
+      [
+        "Compatible con",
+        "Apple Home, Alexa y Google"
+      ],
+      [
+        "Material",
+        "Plástico resistente al fuego (V-0)"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Qué conectar y qué no",
+        "texto": "Va bien para la tele, la consola, la barra de sonido, lámparas, cargadores o el equipo de música. Son aparatos de poca potencia y muchos siguen gastando algo en espera.\n\nSuma los vatios antes de enchufar algo que dé calor. Una estufa de 2.000 W ya ocupa casi todo el margen. Y no conectes una regleta a otra."
+      },
+      {
+        "titulo": "Regleta o enchufes sueltos",
+        "texto": "Si los aparatos están juntos, la regleta sale más ordenada. Si están repartidos por la casa, compra enchufes inteligentes sueltos.\n\nNo apagues con un horario el router si tienes cámaras o alarmas que dependan de él."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Puedo apagar los USB de la Tapo P300 desde la app?",
+        "a": "No. El fabricante indica que los puertos USB están siempre encendidos. Solo se controlan los tres enchufes."
+      },
+      {
+        "q": "¿La Tapo P300 mide el consumo?",
+        "a": "El fabricante no lo incluye en las características de este modelo. Si quieres ver lo que gasta cada aparato, busca uno que indique medición de energía."
+      },
+      {
+        "q": "¿Funciona con Apple Home?",
+        "a": "Sí, y también con Alexa y Google."
+      }
+    ],
+    "fuente": "Web oficial de TP-Link España",
+    "revisado": "2026-12-17"
   },
   {
     "numero": 38,
@@ -2045,7 +2472,8 @@
     ],
     "contras": [
       "Conviene calibrarlo al aire libre de vez en cuando",
-      "Mejor dejarlo enchufado si lo usas todo el día"
+      "No guarda los datos en el móvil",
+      "No detecta monóxido de carbono"
     ],
     "idealPara": "Dormitorios, despachos en casa y habitaciones de niños.",
     "enlace": "https://link.amazon/B0hkC4bCf",
@@ -2059,7 +2487,106 @@
     "slugsAnteriores": [
       "medidor-co2-calidad-aire"
     ],
-    "imagenIlustrativa": true
+    "imagenIlustrativa": true,
+    "tituloSeo": "Temtop C1: precisión, colores y cómo calibrar el medidor de CO2",
+    "descripcionSeo": "Medidor de CO2 Temtop C1: de 400 a 5.000 ppm, precisión de ±(40 ppm + 5 %), batería recargable y cómo calibrarlo. Qué valores indican que debes ventilar.",
+    "noEsPara": "Detectar monóxido de carbono o fugas de gas: para eso hace falta una alarma específica.",
+    "datos": [
+      [
+        "Medida de CO2",
+        "De 400 a 5.000 ppm"
+      ],
+      [
+        "Precisión de CO2",
+        "±(40 ppm + 5 %) entre 400 y 2.500 ppm"
+      ],
+      [
+        "Humedad",
+        "De 0 a 99 %, con ±3 %"
+      ],
+      [
+        "Temperatura",
+        "De −10 a 60 °C, con ±0,5 °C"
+      ],
+      [
+        "Verde",
+        "De 400 a 1.000 ppm"
+      ],
+      [
+        "Amarillo",
+        "De 1.001 a 1.500 ppm"
+      ],
+      [
+        "Rojo",
+        "Más de 1.500 ppm"
+      ],
+      [
+        "Alimentación",
+        "Batería recargable por USB"
+      ]
+    ],
+    "secciones": [
+      {
+        "titulo": "Qué significan los números",
+        "texto": "En la calle hay algo más de 400 ppm de CO2. En una habitación cerrada sube porque respiramos, así que sirve para saber si el aire se está renovando.\n\nPor debajo de 1.000 ppm, el aire se renueva bien. Si pasa de ahí, abre la ventana unos minutos. Por la mañana, un dormitorio con la puerta cerrada y dos personas puede superar con facilidad ese valor."
+      },
+      {
+        "titulo": "Cómo calibrarlo",
+        "texto": "Sácalo al aire libre, a más de un metro de personas y animales, y con batería suficiente. Activa la calibración manual y espera la cuenta atrás de 200 segundos. No lo apagues mientras tanto.\n\nHazlo si en la calle marca muy lejos de 400."
+      },
+      {
+        "titulo": "CO2 no es monóxido de carbono",
+        "texto": "Son dos gases distintos. El CO2 de este medidor indica si hace falta ventilar. El monóxido (CO) lo producen calderas, estufas y braseros que queman mal, y puede matar. Si tienes alguno de esos aparatos, pon además un detector de CO."
+      }
+    ],
+    "comparativa": {
+      "titulo": "CO2 o CO: qué aparato necesitas",
+      "columnas": [
+        "Medidor de CO2",
+        "Detector de CO"
+      ],
+      "filas": [
+        [
+          "Qué mide",
+          "Aire cargado por respirar",
+          "Gas tóxico de una mala combustión"
+        ],
+        [
+          "Para qué",
+          "Saber cuándo ventilar",
+          "Avisar de un peligro grave"
+        ],
+        [
+          "Dónde",
+          "Dormitorio, despacho o aula",
+          "Cerca de calderas, estufas o chimeneas"
+        ],
+        [
+          "¿Alarma?",
+          "No hace falta",
+          "Imprescindible"
+        ]
+      ],
+      "productos": [
+        42
+      ]
+    },
+    "faq": [
+      {
+        "q": "¿Cuánto CO2 es demasiado en una habitación?",
+        "a": "Como referencia, ventila a partir de 1.000 ppm. El Temtop C1 pasa entonces de verde a amarillo."
+      },
+      {
+        "q": "¿El Temtop C1 detecta monóxido de carbono?",
+        "a": "No. Mide dióxido de carbono, temperatura y humedad. Para el monóxido necesitas un detector específico con alarma."
+      },
+      {
+        "q": "¿Lleva pilas?",
+        "a": "No. Tiene batería interna que se carga por USB."
+      }
+    ],
+    "fuente": "Manual de Temtop para el C1",
+    "revisado": "2026-12-17"
   },
   {
     "numero": 40,

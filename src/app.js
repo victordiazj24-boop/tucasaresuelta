@@ -213,3 +213,17 @@
     });
   }
 })();
+
+// Calculadora de consumo
+(() => {
+  const f = document.getElementById("consumo"); if (!f) return;
+  const $ = (id) => document.getElementById(id), n = (x, d) => x.toLocaleString("es-ES", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const ver = () => {
+    const w = parseFloat($("c-w").value), h = parseFloat($("c-h").value), p = parseFloat($("c-p").value), r = $("c-r");
+    if (!(w >= 0 && h >= 0 && h <= 24 && p >= 0)) { r.textContent = "Revisa los datos: las horas van de 0 a 24."; return; }
+    const k = w * h * 30 / 1000, b = document.createElement("strong"); b.textContent = n(k * p, 2) + " € al mes";
+    r.replaceChildren(b, " " + n(k, 1) + " kWh al mes y " + n(k * p * 365 / 30, 2) + " € en un año entero");
+  };
+  $("c-ap").addEventListener("change", (e) => { const [w, h] = e.target.value.split("|"); if (h) { $("c-w").value = w; $("c-h").value = h; } else { $("c-w").value = ""; $("c-w").focus(); } ver(); });
+  f.addEventListener("input", (e) => { if (e.target.id !== "c-ap") ver(); }); f.addEventListener("submit", (e) => e.preventDefault()); ver();
+})();

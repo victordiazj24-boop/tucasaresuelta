@@ -61,7 +61,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .nav .nav-video:hover { background: var(--accent); color: var(--accent-ink); }
 @media (max-width: 640px) {
   .top .wrap { padding-block: 10px; gap: 8px; }
-  .nav { margin-left: 0; width: 100%; overflow-x: auto; flex-wrap: nowrap; }
+  .nav { margin-left: 0; width: 100%; overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+  .nav::-webkit-scrollbar { display: none; }
   .nav a { white-space: nowrap; padding: 6px 10px; }
 }
 
@@ -300,3 +301,11 @@ body:has(.tray.on) .totop, body:has(.buybar.on) .totop { bottom: calc(86px + env
 .datos tbody th { font-weight: 600; width: 38%; }
 .tabla .datos { min-width: 440px; }
 .tabla .datos tbody th { width: 28%; }
+
+/* Calculadora de consumo */
+.consumo { background: var(--surface); border: 1px solid var(--line, #ddd); border-radius: 20px; padding: 22px; display: grid; gap: 14px; }
+.consumo label { display: grid; gap: 5px; font-weight: 600; }
+.consumo input, .consumo select { font: inherit; width: 100%; min-width: 0; min-height: 48px; padding: 8px 12px; border: 1px solid #8a8178; border-radius: 12px; background: #fff; color: #1c1917; }
+.consumo .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.consumo-r { margin: 4px 0 0; } .consumo-r strong { display: block; font-size: 2rem; line-height: 1.15; }
+@media (min-width: 760px) { .hero-grid:has(.consumo) { align-items: start; } }

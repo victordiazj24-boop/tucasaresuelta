@@ -17,7 +17,7 @@
       10
     ],
     "fecha": "2026-09-25",
-    "actualizada": "2026-10-22",
+    "actualizada": "2026-12-17",
     "secciones": [
       {
         "titulo": "Cómo hemos elegido estos productos",
@@ -25,7 +25,7 @@
       },
       {
         "titulo": "Por cuál empezar",
-        "texto": "Si solo vas a comprar uno, empieza por el que ataque lo que más tiempo te quita. Si cocinas a diario, la freidora de aire. Si lo que más te pesa es barrer y fregar, el robot aspirador. Si tu casa tiene humedad o moho, el deshumidificador. Son los tres que más se notan desde el primer día."
+        "texto": "Si solo vas a comprar uno, empieza por el que ataque lo que más tiempo te quita. Si cocinas a diario, la freidora de aire. Si lo que más te pesa es barrer y fregar, el robot aspirador. Si tienes un cuarto pequeño con algo de humedad, el deshumidificador. Con moho, busca uno de compresor, más potente. Son los tres que más se notan desde el primer día."
       }
     ],
     "faq": [
@@ -67,7 +67,7 @@
       },
       {
         "titulo": "La ropa dentro de casa sin humedad",
-        "texto": "Tender dentro sube mucho la humedad y acaba saliendo moho. Un tendedero plegable junto a un deshumidificador seca la colada antes y mantiene paredes y ventanas sin condensación."
+        "texto": "Tender dentro sube mucho la humedad y acaba saliendo moho. Un tendedero plegable junto a un deshumidificador de compresor seca la colada antes y mantiene paredes y ventanas sin condensación."
       },
       {
         "titulo": "El coche, listo para las heladas",
@@ -81,13 +81,14 @@
       },
       {
         "q": "¿Cómo secar la ropa dentro de casa en invierno?",
-        "a": "Con un tendedero de alas en la habitación más ventilada y un deshumidificador cerca. Así seca antes y no aparecen manchas de humedad en las paredes."
+        "a": "Con un tendedero de alas en la habitación más ventilada y un deshumidificador de compresor cerca. Los pequeños, de 300 ml al día, no bastan para una colada. Así seca antes y no aparecen manchas de humedad en las paredes."
       },
       {
         "q": "¿Qué hago si el coche no arranca por el frío?",
         "a": "Si la batería está baja, un arrancador portátil lo arranca en segundos sin necesidad de otro coche. Después, conduce al menos 20 minutos para que se recargue."
       }
-    ]
+    ],
+    "actualizada": "2026-12-17"
   },
   {
     "ruta": "guias/acabar-con-la-humedad-en-casa.html",
@@ -110,7 +111,7 @@
       },
       {
         "titulo": "Qué hacer, paso a paso",
-        "texto": "Primero mide: un termohigrómetro barato te dice la humedad real de cada habitación. Después ventila 10 minutos al día, mejor con corriente cruzada. Si aun así pasas del 60 %, un deshumidificador eléctrico es lo que más agua saca del aire. Para armarios y baños pequeños, los absorbehumedad sin enchufe son suficientes. Y por las mañanas, un limpiacristales de batería quita la condensación de las ventanas antes de que gotee."
+        "texto": "Primero mide: un termohigrómetro barato te dice la humedad real de cada habitación. Después ventila 10 minutos al día, mejor con corriente cruzada. Si aun así pasas del 60 %, un deshumidificador eléctrico es lo que más agua saca del aire: uno pequeño vale para un baño o un dormitorio con humedad leve; con moho o en un sótano hace falta uno de compresor. Para armarios y baños pequeños, los absorbehumedad sin enchufe son suficientes. Y por las mañanas, un limpiacristales de batería quita la condensación de las ventanas antes de que gotee."
       }
     ],
     "faq": [
@@ -120,13 +121,14 @@
       },
       {
         "q": "¿Deshumidificador o absorbe humedad?",
-        "a": "El deshumidificador eléctrico es para habitaciones o pisos enteros con humedad alta. El absorbe humedad sin enchufe sirve para espacios pequeños y cerrados, como armarios, baños o trasteros."
+        "a": "El deshumidificador de compresor es para habitaciones o pisos enteros con humedad alta. Uno pequeño, sin compresor, sirve para un cuarto con humedad leve. El absorbe humedad sin enchufe sirve para espacios pequeños y cerrados, como armarios, baños o trasteros."
       },
       {
         "q": "¿El deshumidificador ayuda a secar la ropa?",
-        "a": "Sí. Al sacar el agua del aire, la ropa tendida dentro de casa se seca bastante antes, algo muy útil en invierno."
+        "a": "Sí, si es de compresor. Al sacar el agua del aire, la ropa tendida dentro de casa se seca bastante antes, algo muy útil en invierno."
       }
-    ]
+    ],
+    "actualizada": "2026-12-17"
   },
   {
     "ruta": "guias/cocina-pequena-bien-aprovechada.html",
@@ -399,7 +401,7 @@
   },
   {
     "ruta": "guias/coche-siempre-a-punto.html",
-    "titulo": "El coche siempre a punto: 7 accesorios baratos que merecen la pena",
+    "titulo": "El coche siempre a punto: 10 accesorios baratos que merecen la pena",
     "descripcion": "Luz V16, compresor, aspirador de mano, organizador de maletero, soporte de móvil, extintor y alcoholímetro: lo útil para el coche por poco dinero.",
     "intro": "Con estos accesorios llevas lo obligatorio, viajas más tranquilo y mantienes el coche limpio y ordenado. Todos son baratos y muy bien valorados en Amazon.",
     "productos": [
@@ -435,6 +437,6 @@
         "a": "Sí, siempre que esté fijo, no tape la visión y no lo manipules mientras conduces."
       }
     ],
-    "actualizada": "2026-11-28"
+    "actualizada": "2026-12-17"
   }
 ]
