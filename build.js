@@ -314,7 +314,8 @@ for (const p of prods) {
 ${detalle(p, base)}
 ${extra(p)}
 ${related.length ? `<section class="band"><div class="wrap"><div class="band-head"><h2>También te puede interesar</h2></div><div class="grid">${related.map((x) => card(x, base)).join("")}</div></div></section>` : ""}`;
-  const jsonld = { "@context": "https://schema.org", "@type": "Product", name: p.nombre, description: p.resumen, brand: { "@type": "Brand", name: p.marca }, category: c.nombre };
+  // Artículo y no "Product": Google exige precio o valoraciones en los productos, y aquí no hay ni uno ni otro
+  const jsonld = { "@context": "https://schema.org", "@type": "Article", headline: p.nombre, description: p.resumen, articleSection: c.nombre, datePublished: p.fecha, dateModified: p.revisado || p.fecha, author: { "@type": "Organization", name: cfg.nombre, url: cfg.dominio }, publisher: { "@type": "Organization", name: cfg.nombre, url: cfg.dominio } };
   if (p.imagen) jsonld.image = /^https?:/.test(p.imagen) ? p.imagen : `${cfg.dominio}/${p.imagen}`;
   const img = p.imagen && !/</.test(p.imagen) ? p.imagen : "";
   add(`producto/${p.slug}.html`, layout({ title: p.nombre, fullTitle: p.tituloSeo || tituloFicha(p.nombre), description: p.descripcionSeo || `${p.resumen} Lo mejor, lo que hay que tener en cuenta y para quién es.`, base, canonical: `producto/${p.slug}.html`, body, image: img, type: "article", jsonld: [jsonld, crumbsLd([["Inicio", ""], [c.nombre, `categoria/${c.slug}.html`], [p.nombre, `producto/${p.slug}.html`]]), ...faqLd(p)] }));
