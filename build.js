@@ -422,6 +422,7 @@ fs.copyFileSync(path.join(ROOT, "src/style.css"), path.join(OUT, "assets/style.c
 fs.copyFileSync(path.join(ROOT, "src/app.js"), path.join(OUT, "assets/app.js"));
 fs.cpSync(path.join(ROOT, "src/fonts"), path.join(OUT, "assets/fonts"), { recursive: true });
 if (fs.existsSync(path.join(ROOT, "src/img"))) fs.cpSync(path.join(ROOT, "src/img"), path.join(OUT, "assets/img"), { recursive: true });
+fs.copyFileSync(path.join(ROOT, "src", "favicon.ico"), path.join(OUT, "favicon.ico")); // lo piden los navegadores y Google aunque haya SVG
 fs.writeFileSync(path.join(OUT, "favicon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#ea580c"/><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15 16 7l10 8"/><path d="M9 14v11h14V14"/><path d="m12.5 19.5 2.5 2.5 4.5-4.5"/></g></svg>`);
 fs.writeFileSync(path.join(OUT, "CNAME"), new URL(cfg.dominio).hostname + "\n");
 fs.writeFileSync(path.join(OUT, ".nojekyll"), "");
