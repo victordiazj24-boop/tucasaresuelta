@@ -309,3 +309,8 @@ body:has(.tray.on) .totop, body:has(.buybar.on) .totop { bottom: calc(86px + env
 .consumo .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .consumo-r { margin: 4px 0 0; } .consumo-r strong { display: block; font-size: 2rem; line-height: 1.15; }
 @media (min-width: 760px) { .hero-grid:has(.consumo) { align-items: start; } }
+/* Índice de las guías */
+.toc { margin-top: 8px; margin-bottom: 8px; }
+.toc p { margin: 0 0 6px; }
+.toc ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+.toc a { font-weight: 600; }

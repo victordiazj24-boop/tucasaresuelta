@@ -253,12 +253,15 @@ add("index.html", layout({ title: cfg.nombre, fullTitle: `${cfg.nombre} · Los m
 add("preview.html", layout({ title: cfg.nombre, description: cfg.descripcion, base: "", canonical: "", current: "home", data: true, body: homeBody(""), preview: true, noindex: true }));
 
 // Texto extra (secciones y preguntas frecuentes) para guías y categorías
+const anclaId = (t) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+// Índice para las guías con varios apartados: lleva directo a los consejos, que van después de los productos.
+const indiceGuia = (o) => (o.secciones || []).length < 3 ? "" : `<nav class="wrap toc" aria-label="En esta guía"><p><strong>En esta guía</strong></p><ul>${o.secciones.map((x) => `<li><a href="#${anclaId(x.titulo)}">${esc(x.titulo)}</a></li>`).join("")}<li><a href="#productos">Los productos recomendados</a></li>${(o.faq || []).length ? `<li><a href="#preguntas">Preguntas frecuentes</a></li>` : ""}</ul></nav>`;
 function extra(o) {
   const secs = o.secciones || [], faq = o.faq || [];
   if (!secs.length && !faq.length) return "";
   return `<section class="band"><div class="wrap prose">
-${secs.map((x) => `<h2>${esc(x.titulo)}</h2>${x.texto.split("\n\n").map((t) => `<p>${esc(t)}</p>`).join("")}`).join("\n")}
-${faq.length ? `<h2>Preguntas frecuentes</h2>${faq.map((x) => `<h3>${esc(x.q)}</h3><p>${esc(x.a)}</p>`).join("")}` : ""}
+${secs.map((x) => `<h2 id="${anclaId(x.titulo)}">${esc(x.titulo)}</h2>${x.texto.split("\n\n").map((t) => /^- /.test(t) ? `<ul>${t.split("\n").map((l) => `<li>${esc(l.replace(/^- /, ""))}</li>`).join("")}</ul>` : `<p>${esc(t)}</p>`).join("")}`).join("\n")}
+${faq.length ? `<h2 id="preguntas">Preguntas frecuentes</h2>${faq.map((x) => `<h3>${esc(x.q)}</h3><p>${esc(x.a)}</p>`).join("")}` : ""}
 </div></section>`;
 }
 const faqLd = (o) => (o.faq && o.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: o.faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })) }] : []);
@@ -343,7 +346,8 @@ for (const g of guias) {
   const list = g.productos.map(byNum).filter(Boolean);
   const body = `<div class="wrap"><p class="crumbs"><a href="${base}index.html">Inicio</a> / <a href="${base}guias.html">Guías</a></p></div>
 <section class="hero"><div class="wrap"><p class="eyebrow">Guía · ${new Date(g.fecha).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" })}</p><h1>${esc(g.titulo)}</h1><p class="hero-lead">${esc(g.intro)}</p></div></section>
-<section class="catalog"><div class="wrap"><ol class="rank">
+${indiceGuia(g)}
+<section class="catalog" id="productos"><div class="wrap"><ol class="rank">
 ${list.map((p, i) => `<li class="rank-item">${visual(p, base)}<div class="body"><p class="eyebrow">Puesto ${i + 1} · ${esc(catOf(p.categoria).nombre)}</p><h2><a href="${base}producto/${p.slug}.html">${esc(p.nombre)}</a></h2><p>${esc(p.porQue)}</p>${p.idealPara ? `<p class="muted"><strong>Ideal para:</strong> ${esc(p.idealPara)}</p>` : ""}<div class="pd-cta">${buyBtn(p)}<a class="btn btn-ghost" href="${base}producto/${p.slug}.html">Ficha completa</a></div></div></li>`).join("\n")}
 </ol></div></section>
 ${extra(g)}`;

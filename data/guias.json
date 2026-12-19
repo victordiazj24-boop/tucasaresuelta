@@ -1,7 +1,7 @@
 [
   {
     "ruta": "2026/09/los-10-mejores-productos-para-el-hogar.html",
-    "titulo": "Los 10 mejores productos para el hogar que te facilitan la vida",
+    "titulo": "Productos útiles para el hogar: los 10 que más facilitan la vida",
     "descripcion": "10 productos de Amazon muy bien valorados que ahorran tiempo en la cocina, en la limpieza y en el día a día.",
     "intro": "Hemos reunido 10 productos de Amazon que resuelven problemas reales de casa: cocinar más rápido, limpiar con menos esfuerzo, respirar mejor y tener todo ordenado. Están ordenados por el impacto que tienen en el día a día.",
     "productos": [
@@ -17,7 +17,7 @@
       10
     ],
     "fecha": "2026-09-25",
-    "actualizada": "2026-12-17",
+    "actualizada": "2026-12-19",
     "secciones": [
       {
         "titulo": "Cómo hemos elegido estos productos",
@@ -92,12 +92,12 @@
   },
   {
     "ruta": "guias/acabar-con-la-humedad-en-casa.html",
-    "titulo": "Cómo acabar con la humedad y el moho en casa",
-    "descripcion": "Los aparatos que de verdad funcionan contra la humedad, la condensación en las ventanas y el olor a cerrado.",
-    "intro": "La humedad no se arregla con lejía cada dos semanas. Hay que sacar el agua del aire y de los cristales antes de que se convierta en moho. Estos son los productos que lo consiguen.",
+    "titulo": "Cómo quitar la humedad en casa: causas, manchas y soluciones",
+    "descripcion": "Cómo saber si tu humedad es de condensación, capilaridad o filtración, cómo quitar las manchas de moho y qué funciona de verdad para que no vuelvan.",
+    "intro": "Antes de comprar nada, averigua de dónde viene el agua. La mayoría de las casas tienen humedad por condensación, que se arregla ventilando y controlando la humedad del aire. Las otras dos causas necesitan obra, y ningún aparato las soluciona.",
     "productos": [
-      10,
       28,
+      10,
       29,
       7,
       31,
@@ -106,12 +106,20 @@
     "fecha": "2026-10-21",
     "secciones": [
       {
-        "titulo": "Por qué aparece la humedad en casa",
-        "texto": "Cocinar, ducharse, secar ropa dentro y hasta respirar llenan el aire de vapor de agua. Cuando ese vapor toca una pared o un cristal frío, se condensa. Si pasa a diario, aparecen las gotas en las ventanas, el olor a cerrado y, al final, las manchas negras de moho.\n\nLo ideal es mantener la humedad entre el 40 y el 60 %. Por encima del 60 % el moho lo tiene fácil."
+        "titulo": "Los tres tipos de humedad y cómo distinguirlos",
+        "texto": "- Condensación: gotas en los cristales por la mañana, manchas negras en esquinas altas, detrás de los armarios y en el baño. Empeora en invierno y con la casa cerrada. Es la más común.\n- Capilaridad: el agua sube del suelo por la pared. La mancha está en la parte baja, hasta un metro más o menos, con pintura que se abomba y polvo blanco de sal. Pasa sobre todo en bajos y casas antiguas.\n- Filtración: el agua entra desde fuera por una grieta, el tejado o una tubería. La mancha crece después de llover o aparece siempre en el mismo sitio, a veces con cerco amarillento.\n\nSi dudas, pega con cinta un trozo de papel de aluminio de unos 30 cm en la pared durante dos días. Si la humedad aparece por fuera del aluminio, es condensación del aire de la habitación. Si aparece por detrás, sale de la pared."
       },
       {
-        "titulo": "Qué hacer, paso a paso",
-        "texto": "Primero mide: un termohigrómetro barato te dice la humedad real de cada habitación. Después ventila 10 minutos al día, mejor con corriente cruzada. Si aun así pasas del 60 %, un deshumidificador eléctrico es lo que más agua saca del aire: uno pequeño vale para un baño o un dormitorio con humedad leve; con moho o en un sótano hace falta uno de compresor. Para armarios y baños pequeños, los absorbehumedad sin enchufe son suficientes. Y por las mañanas, un limpiacristales de batería quita la condensación de las ventanas antes de que gotee."
+        "titulo": "Cómo quitar las manchas de moho",
+        "texto": "Ponte guantes y mascarilla y ventila la habitación. Limpia la mancha con una mezcla de una parte de lejía y diez de agua, o con un limpiador antimoho, y deja que actúe según indique el envase. No mezcles nunca lejía con amoniaco ni con otros limpiadores.\n\nCuando la pared esté seca, si quieres pintar, usa pintura antimoho. Pintar encima sin limpiar, o sin corregir la causa, solo esconde el problema unas semanas."
+      },
+      {
+        "titulo": "Qué hacer con la humedad de condensación",
+        "texto": "- Ventila diez minutos al día, mejor con corriente cruzada, también en invierno.\n- Usa el extractor o abre la ventana al ducharte y al cocinar, y pon la tapa en las ollas.\n- Separa los muebles unos centímetros de las paredes que dan a la calle.\n- Evita tender la ropa dentro sin ventilar o sin un deshumidificador.\n- Mantén una temperatura parecida en toda la casa: las habitaciones muy frías son donde más condensa.\n\nMide la humedad con un termohigrómetro. Entre el 40 y el 60 % se está bien. Si pasa a menudo del 60 %, un deshumidificador ayuda: uno pequeño, sin compresor, vale para un cuarto con humedad leve; con moho o en una vivienda entera hace falta uno de compresor."
+      },
+      {
+        "titulo": "Capilaridad y filtraciones: cuándo llamar a un profesional",
+        "texto": "Si la mancha sale de la parte baja de la pared o del exterior, ningún deshumidificador ni absorbe humedad la va a quitar: el agua seguirá entrando. Hace falta revisar la causa (impermeabilizar, sellar una grieta, arreglar una bajante o una tubería).\n\nSi vives de alquiler, avisa al propietario por escrito. Si la filtración viene de la fachada, el tejado o un piso vecino, suele corresponder a la comunidad o al vecino: comunícalo cuanto antes y guarda fotos con fecha."
       }
     ],
     "faq": [
@@ -126,9 +134,17 @@
       {
         "q": "¿El deshumidificador ayuda a secar la ropa?",
         "a": "Sí, si es de compresor. Al sacar el agua del aire, la ropa tendida dentro de casa se seca bastante antes, algo muy útil en invierno."
+      },
+      {
+        "q": "¿Por qué vuelve el moho aunque lo limpie?",
+        "a": "Porque la causa sigue ahí. Limpiar quita la mancha, pero si la pared sigue húmeda el moho reaparece en unas semanas. Ventila, mide la humedad y, si la mancha sale de la pared, busca el origen."
+      },
+      {
+        "q": "¿Sirve la sal o el arroz para quitar la humedad?",
+        "a": "Absorben muy poca agua. Para un cajón pueden valer; para una habitación, no notarás la diferencia."
       }
     ],
-    "actualizada": "2026-12-17"
+    "actualizada": "2026-12-19"
   },
   {
     "ruta": "guias/cocina-pequena-bien-aprovechada.html",
@@ -171,9 +187,9 @@
   },
   {
     "ruta": "guias/limpiar-la-casa-en-la-mitad-de-tiempo.html",
-    "titulo": "Limpiar la casa en la mitad de tiempo",
-    "descripcion": "Los productos de limpieza que más tiempo ahorran: robot, escoba sin cable, mopa giratoria, vapor y más.",
-    "intro": "Limpiar no tiene por qué llevarte la mañana del sábado. Con estos productos, el robot hace el día a día y tú solo repasas.",
+    "titulo": "Cómo limpiar la casa rápido: por dónde empezar y lista de tareas",
+    "descripcion": "Por dónde empezar a limpiar una casa, el orden que ahorra tiempo, un plan para limpiar en una hora y la lista de qué limpiar cada día, semana y mes.",
+    "intro": "Limpiar rápido no es correr, es seguir un orden y no hacer dos veces lo mismo. Aquí tienes por dónde empezar, un plan para una hora, la lista de qué toca cada día, semana y mes, y los aparatos que más tiempo ahorran.",
     "productos": [
       2,
       18,
@@ -188,25 +204,49 @@
     "fecha": "2026-10-21",
     "secciones": [
       {
-        "titulo": "El método: que las máquinas hagan lo diario",
-        "texto": "El truco para limpiar en la mitad de tiempo es separar lo diario de lo semanal. Lo diario (polvo y migas del suelo) lo hace el robot aspirador mientras no estás. Para los repasos rápidos, una escoba sin cable que esté siempre cargada. Así el fin de semana solo queda lo puntual: baño, cristales y alguna mancha."
+        "titulo": "Por dónde se empieza a limpiar una casa",
+        "texto": "Sigue tres reglas y casi todo lo demás sale solo:\n\n- De arriba abajo: primero el polvo de estantes y muebles, al final el suelo. Lo que cae se recoge una sola vez.\n- De dentro hacia fuera: empieza por la habitación del fondo y termina en la entrada, para no pisar lo que ya está limpio.\n- De lo seco a lo húmedo: primero quitar polvo y aspirar, después fregar. Si friegas con polvo, haces barro.\n\nAntes de nada, recoge. Diez minutos guardando cosas, tirando papeles y llevando la ropa a su sitio hacen que el resto vaya el doble de rápido. Y pon a trabajar lo que trabaja solo: la lavadora, el lavavajillas o un producto en el baño mientras haces otra cosa."
+      },
+      {
+        "titulo": "Cómo limpiar la casa en una hora",
+        "texto": "Para un piso de dos o tres habitaciones con mantenimiento normal:\n\n- Minutos 0 a 10: recoger todo y abrir ventanas. Echa el producto en el inodoro y la ducha para que actúe.\n- Minutos 10 a 25: polvo de arriba abajo en todas las habitaciones con un paño de microfibra.\n- Minutos 25 a 40: baño. Lavabo, espejo, inodoro y ducha, que ya llevan un rato con el producto.\n- Minutos 40 a 50: cocina. Encimera, placa, frente de los armarios y fregadero.\n- Minutos 50 a 60: aspirar y fregar el suelo, de la habitación del fondo hacia la puerta.\n\nSi tienes un robot aspirador, ponlo en marcha mientras haces el polvo y te ahorras diez minutos de suelo."
+      },
+      {
+        "titulo": "Qué limpiar cada día, cada semana y cada mes",
+        "texto": "Una lista orientativa. Ajústala a tu casa: con niños, mascotas o alergias, algunas tareas tocan más a menudo.\n\n- Cada día: fregar los platos, limpiar la encimera y la mesa, barrer o pasar el robot por la cocina y la entrada, ventilar diez minutos.\n- Cada semana: baño completo, polvo de muebles, aspirar y fregar toda la casa, cambiar las sábanas y las toallas, limpiar el microondas, sacar la basura de reciclaje.\n- Cada mes: cristales y espejos a fondo, nevera por dentro, filtro de la campana, rodapiés, puertas e interruptores, el filtro y la goma de la lavadora.\n- Cada temporada: horno, debajo de los muebles, colchón, cortinas, armarios por dentro y terrazas.\n\nRepartir lo semanal en ratos cortos (el lunes el baño, el miércoles el polvo) evita que todo se acumule para el sábado."
+      },
+      {
+        "titulo": "Limpieza a fondo de Año Nuevo o de primavera",
+        "texto": "Una vez o dos al año conviene llegar a lo que no se ve. Hazlo por habitaciones, un día cada una, para no agotarte:\n\n- Vacía y limpia armarios y cajones, y aparta lo que no uses.\n- Mueve los muebles que se puedan y limpia debajo y detrás.\n- Lava cortinas, fundas de cojines y mantas.\n- Limpia el horno, la campana y las juntas del baño.\n- Revisa las esquinas y detrás de los muebles pegados a paredes exteriores: es donde aparece el moho."
       },
       {
         "titulo": "Lo que más tiempo ahorra",
-        "texto": "La fregona con cubo centrifugador evita escurrir a mano y el suelo seca antes. La limpiadora a vapor quita la grasa y la cal sin productos químicos. Un cepillo eléctrico frota juntas y bañera por ti. Y unos buenos paños de microfibra atrapan el polvo en lugar de moverlo de sitio."
+        "texto": "El robot aspirador mantiene el suelo limpio cada día sin que hagas nada. La escoba sin cable sirve para los repasos rápidos, las escaleras y el sofá. La fregona con cubo centrifugador evita escurrir a mano y el suelo seca antes.\n\nLa limpiadora a vapor quita grasa y cal sin productos agresivos, y el cepillo eléctrico frota las juntas por ti. Para cristales y mamparas, un limpiacristales que aspira el agua deja menos marcas que el papel. Y unos buenos paños de microfibra atrapan el polvo en lugar de moverlo."
       }
     ],
     "faq": [
       {
+        "q": "¿Por dónde empiezo a limpiar una casa muy sucia?",
+        "a": "Por recoger y tirar lo que sobra, habitación por habitación. Después sigue el orden de siempre: de arriba abajo y de dentro hacia fuera. Ponte una meta corta, como una habitación al día, para no abandonar a mitad."
+      },
+      {
+        "q": "¿Cada cuánto hay que limpiar la casa?",
+        "a": "Lo básico (platos, encimeras y barrer la cocina) cada día; baño, polvo y suelos, una vez a la semana; cristales, nevera y rodapiés, una vez al mes. Con mascotas o alergias, aspira más a menudo."
+      },
+      {
+        "q": "¿Qué se limpia primero, el baño o la cocina?",
+        "a": "Da igual, pero echa primero el producto en el baño y deja que actúe mientras haces otra cosa. El suelo, siempre al final."
+      },
+      {
         "q": "¿Robot aspirador o escoba sin cable?",
-        "a": "Se complementan. El robot mantiene el suelo limpio cada día sin que hagas nada; la escoba sin cable es para los repasos rápidos, las escaleras, el sofá y el coche."
+        "a": "Se complementan. El robot mantiene el suelo cada día sin que hagas nada; la escoba sin cable es para los repasos, las escaleras, el sofá y el coche."
       },
       {
         "q": "¿La limpieza a vapor sirve para todos los suelos?",
         "a": "No. Va muy bien en baldosa, gres y juntas, pero no se recomienda en madera sin sellar ni en algunos laminados. Mira las indicaciones de tu suelo."
       }
     ],
-    "actualizada": "2026-11-28"
+    "actualizada": "2026-12-19"
   },
   {
     "ruta": "guias/ganar-espacio-en-casa.html",
@@ -385,6 +425,10 @@
       {
         "titulo": "Antes de comprar",
         "texto": "Los precios en Amazon cambian mucho en noviembre y diciembre, sobre todo alrededor del Black Friday. Pulsa el botón de cada producto para ver el precio de hoy y el plazo de entrega, y compra con margen si es para una fecha concreta."
+      },
+      {
+        "titulo": "Cómo acertar con un regalo útil",
+        "texto": "Piensa en lo que esa persona hace a menudo y le cuesta: cocinar todos los días, pelearse con la humedad, quedarse sin espacio en el armario o salir con el coche en invierno. Un regalo útil resuelve una molestia concreta.\n\n- Para quien cocina mucho: algo que ahorre tiempo o sitio en la cocina.\n- Para casas con humedad o frío: un medidor de humedad o algo que caliente sin encender la calefacción.\n- Para quien conduce a diario: accesorios para el coche que saquen de un apuro.\n- Para quien vive con mascotas: lo que ayuda con el pelo.\n\nSi no sabes la medida o el modelo (rosca de una bombilla, tamaño de un armario), elige algo que no dependa de eso, o pregunta con disimulo antes de comprar."
       }
     ],
     "faq": [
@@ -395,9 +439,13 @@
       {
         "q": "¿Llegará a tiempo para Navidad?",
         "a": "Depende del vendedor y del envío. En la página de Amazon de cada producto ves la fecha de entrega estimada antes de comprar."
+      },
+      {
+        "q": "¿Qué regalo útil hacer a alguien que tiene de todo?",
+        "a": "Algo que se gaste o que mejore lo que ya usa: un medidor de humedad, unas bolsas de vacío para ganar espacio o un accesorio para el coche. Suelen ser regalos que nadie se compra a sí mismo."
       }
     ],
-    "actualizada": "2026-11-28"
+    "actualizada": "2026-12-19"
   },
   {
     "ruta": "guias/coche-siempre-a-punto.html",
